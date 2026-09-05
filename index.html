@@ -1,113 +1,265 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Restubunda</title>
-    <link rel="stylesheet" href="app.css">
+    <title>Restubunda Copy Center</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="path/to/font-awesome/css/font-awesome.min.css">
-    <link
-        href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&family=Oleo+Script:wght@400;700&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Oleo+Script:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="app.css">
 </head>
 
 <body>
-    <nav>
-        <div class="navbar">
+    <!-- Navbar -->
+    <nav class="navbar" id="mainNavbar">
+        <div class="nav-container">
             <div class="logo-section">
                 <a href="#header" class="logo">Restubunda</a>
             </div>
-            <div class="toggle-nav">
-                <i class="fa openNav active-nav fa-bars" aria-hidden="true"></i>
-                <i class="fa-solid closeNav fa-xmark"></i>
-            </div>
-            <div class="right">
-                <a href="#about">About</a>
-                <a href="#product">Our Product</a>
-                <a href="#contact">Contact</a>
+
+            <div class="nav-right-group">
+                <div class="right" id="navMenu">
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#product" class="nav-link">Our Product</a>
+                    <a href="#faq" class="nav-link">FAQ</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </div>
+
+                <!-- Dark / Light Mode Toggle Button -->
+                <button id="themeToggle" class="theme-toggle-btn" aria-label="Ganti Mode Gelap/Terang" title="Ganti Mode Gelap/Terang">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+
+                <!-- Mobile Nav Toggle -->
+                <div class="toggle-nav" id="navToggle" aria-label="Toggle Navigation">
+                    <i class="fa-solid fa-bars openNav active-nav"></i>
+                    <i class="fa-solid fa-xmark closeNav"></i>
+                </div>
             </div>
         </div>
     </nav>
 
+    <!-- Header Section -->
     <header id="header">
-        <div class="content-header">
+        <div class="header-overlay"></div>
+        <div class="content-header reveal">
             <h1 class="name">Restubunda Copy Center</h1>
-            <p class="text-header">Ayo datang ke Restubunda Copy Center, copy dokumen anda dan lengkapi alat tulis
-                kantor anda.</p>
-        </div>
-        <div class="btn-header">
-            <a href="#about"><button class="btn-primary">About Us</button></a>
-            <a href="#contact"><button class="btn-second">Contact Us</button></a>
+            <p class="text-header">
+                Ayo datang ke Restubunda Copy Center, copy dokumen anda dan lengkapi alat tulis kantor anda.
+            </p>
+            <div class="btn-header">
+                <a href="#about"><button class="btn-primary">About Us</button></a>
+                <a href="#contact"><button class="btn-second">Contact Us</button></a>
+            </div>
         </div>
     </header>
 
-    <section id="about">
+    <!-- About Section -->
+    <section id="about" class="reveal">
         <div class="content-about">
+            <span class="badge-subtitle">TENTANG KAMI</span>
             <h1 class="name">Restubunda Copy Center</h1>
             <p class="description">
-                Restubunda Copy Center adalah sebuah perusahaan yang bergerak dibidang copywriting. Kami menyediakan
-                berbagai jenis copywriting sesuai kebutuhan anda. Kami juga menyediakan berbagai perlengkapan kantor.
-                Kami akan melayani anda dengan tulus.
+                Restubunda Copy Center adalah penyedia layanan yang bergerak di bidang fotokopi, percetakan digital, penjilidan, dan perlengkapan kantor. Kami menyediakan berbagai jenis layanan penggandaan dokumen sesuai kebutuhan Anda dengan hasil yang bersih, cepat, dan presisi. Kami juga menyediakan berbagai alat tulis kantor (ATK) lengkap untuk kebutuhan sekolah, kuliah, dan perkantoran. Kami siap melayani Anda dengan ramah dan tulus.
             </p>
         </div>
         <div class="img-header">
-            <img src="https://png.pngtree.com/png-vector/20230728/ourmid/pngtree-copier-clipart-worker-using-photocopier-and-printer-cartoon-character-illustration-vector-png-image_6805294.png"
-                alt="fotocopy">
+            <img src="img/hero-banner.jpg" alt="Restubunda Copy Center">
         </div>
     </section>
 
+    <!-- Our Product Section -->
     <section id="product">
-        <h1 class="product-header">Our Product</h1>
+        <div class="product-title-wrap reveal">
+            <span class="badge-subtitle">LAYANAN & PRODUK</span>
+            <h1 class="product-header">Our Product</h1>
+        </div>
         <div class="card-products">
-            <div class="product-type">
-                <h1 class="name-product">Alat Tulis Kantor</h1>
-                <img class="img-product"
-                    src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgpG0ul5WQ-AI2dFxPsvo5FPxi0Ib_pl-uTLYf2h1HSUzjTuGENmoCIMbyEC6EFAy8rbz8y0za5viuo9Pdg1a62TcKITiP-69DVD-0VqDYuZR_PDnvs9rGIMdQq5GSzpbsdb0pGcPmAWXtt/s1600/636054031525782901-1422909214_Office-Supplies.jpg"
-                    alt="Alat Tulis Kantor">
-                <p class="description-product">Menyediakan berbagai alat tulis kantor seperti pulpen, pensil, penggaris,
-                    buku, penghapus, dll.</p>
+            <!-- Product 1: Alat Tulis Kantor -->
+            <div class="product-type reveal">
+                <div class="img-wrapper">
+                    <img class="img-product" src="img/product-atk.jpg" alt="Alat Tulis Kantor">
+                </div>
+                <h2 class="name-product">Alat Tulis Kantor</h2>
+                <p class="description-product">
+                    Menyediakan berbagai alat tulis kantor dan sekolah seperti buku, binder, pulpen gel, pensil, map arsip, penggaris, penghapus, lem, dan kebutuhan kantor lainnya.
+                </p>
             </div>
-            <div class="product-type">
-                <h1 class="name-product">Print & Fotocopy</h1>
-                <img class="img-product"
-                    src="https://png.pngtree.com/png-vector/20220718/ourmid/pngtree-professional-office-copier-printer-copy-png-image_5909298.png"
-                    alt="Fotocopy & Print">
-                <p class="description-product">Melayani fotocopy dari ukuran kertas A4, F4, hingga A3. dan print dengan
-                    ukuran A4 dan F4. Jenis kertas bisa beragam ada yang tebal dan berwarna, tipis berwarna, dll.</p>
+
+            <!-- Product 2: Print & Fotocopy -->
+            <div class="product-type reveal">
+                <div class="img-wrapper">
+                    <img class="img-product" src="img/product-print.jpg" alt="Print & Fotocopy">
+                </div>
+                <h2 class="name-product">Print & Fotocopy</h2>
+                <p class="description-product">
+                    Melayani fotocopy dari ukuran kertas A4, F4, hingga A3, dan print dengan ukuran A4 dan F4. Jenis kertas beragam ada yang tebal, tipis, putih, dan berwarna.
+                </p>
             </div>
-            <div class="product-type">
-                <h1 class="name-product">Penjilidan</h1>
-                <img class="img-product"
-                    src="https://wellenprint.com/wp-content/uploads/2024/01/Jenis-Jilid-Buku-Lakban-1400-x-800px-1024x585.jpg.webp"
-                    alt="Penjilidan">
-                <p class="description-product">Melayani penjilidan buku Seperti Softcover, Hardcover/skripsi, dan lakban
-                    dengan bermacam-macam ketebalan</p>
+
+            <!-- Product 3: Penjilidan -->
+            <div class="product-type reveal">
+                <div class="img-wrapper">
+                    <img class="img-product" src="img/product-jilid.jpg" alt="Penjilidan">
+                </div>
+                <h2 class="name-product">Penjilidan</h2>
+                <p class="description-product">
+                    Melayani penjilidan buku Seperti Softcover, Hardcover/skripsi, dan lakban dengan bermacam-macam ketebalan.
+                </p>
             </div>
         </div>
     </section>
-    <section id="contact">
-        <div class="card-contacts">
-            <div class="contact-map">
-                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1980.3657674055994!2d109.18416660294503!3d-6.922662052246024!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6fb9e2c1af2a3b%3A0x15a7f97b47c368c!2sPhoto%20Copy%20Restu%20Bunda!5e0!3m2!1sen!2sid!4v1715592126985!5m2!1sen!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+    <!-- FAQ Section (Fitur 3) -->
+    <section id="faq" class="reveal">
+        <div class="faq-container">
+            <div class="product-title-wrap">
+                <span class="badge-subtitle">TANYA JAWAB</span>
+                <h1 class="product-header">Pertanyaan yang Sering Diajukan</h1>
             </div>
-            <div class="contact-description">
-                <h1>Contact Us</h1>
-                <div class="contact-item">
-                    <img class="icon" src="img/wa.png" alt="WhatsApp">
-                    <p>082329426612</p>
+            <div class="faq-accordion">
+                <div class="faq-item active">
+                    <button class="faq-question" aria-expanded="true">
+                        <span>Apakah bisa kirim file terlebih dahulu lewat WhatsApp?</span>
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Bisa. Anda dapat mengirimkan dokumen dalam format PDF atau Word ke WhatsApp kami. Dokumen akan langsung kami proses cetak sehingga Anda tinggal mengambilnya saat sudah jadi tanpa harus antre lama.</p>
+                    </div>
                 </div>
-                <div class="contact-item">
-                    <img class="icon" src="img/gmail.png" alt="gmail">
-                    <p>ekasyafrinonazhifan@gmail.com</p>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Ukuran kertas apa saja yang tersedia untuk fotokopi dan print?</span>
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Kami menyediakan berbagai ukuran kertas seperti A4, F4 (Folio), hingga A3, baik cetak hitam-putih maupun warna dengan pilihan kertas tebal, tipis, maupun berwarna.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Jenis penjilidan apa saja yang dilayani?</span>
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Kami melayani penjilidan Softcover, Hardcover/skripsi dengan tulisan emas/silver (emboss) sesuai standar kampus, serta jilid lakban dengan berbagai pilihan ketebalan dokumen.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Apakah fotokopi dan print dokumen bisa langsung ditunggu?</span>
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Bisa. Untuk fotokopi dokumen, print tugas, dan penjilidan lakban dapat langsung ditunggu di toko kami dengan pengerjaan cepat dan rapi.</p>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <script src="https://kit.fontawesome.com/cb731b1b9e.js" crossorigin="anonymous"></script>
+    <!-- Contact Section -->
+    <section id="contact" class="reveal">
+        <div class="contact-container">
+            <div class="product-title-wrap text-center">
+                <span class="badge-subtitle">LOKASI & KONTAK</span>
+                <h1 class="product-header">Contact Us</h1>
+                <p class="contact-lead">Silakan datang langsung ke toko kami atau hubungi kami melalui saluran berikut.</p>
+            </div>
+
+            <div class="card-contacts">
+                <!-- Map Panel with Header Action Bar -->
+                <div class="contact-map-wrapper">
+                    <div class="map-topbar">
+                        <div class="map-status">
+                            <span class="map-pin-dot"></span>
+                            <span class="map-title-text">Photo Copy Restu Bunda</span>
+                        </div>
+                        <a href="https://www.google.com/maps/place/Photo+Copy+Restu+Bunda/@-6.9219009,109.1855912,21z/data=!4m12!1m5!3m4!2zNsKwNTUnMjEuNiJTIDEwOcKwMTEnMDMuMCJF!8m2!3d-6.9226621!4d109.1841666!3m5!1s0x2e6fb9e2c1af2a3b:0x15a7f97b47c368c!8m2!3d-6.9218623!4d109.1857714!16s%2Fg%2F11f7899073?entry=ttu" target="_blank" rel="noopener noreferrer" class="map-route-btn">
+                            <i class="fa-solid fa-diamond-turn-right"></i> Buka Rute Peta
+                        </a>
+                    </div>
+                    <iframe
+                        title="Lokasi Google Maps Restubunda Copy Center"
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1980.3657674055994!2d109.18416660294503!3d-6.922662052246024!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6fb9e2c1af2a3b%3A0x15a7f97b47c368c!2sPhoto%20Copy%20Restu%20Bunda!5e0!3m2!1sen!2sid!4v1715592126985!5m2!1sen!2sid"
+                        width="100%" height="390" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+
+                <!-- Contact Description & Interactive Items -->
+                <div class="contact-description">
+                    <div class="contact-desc-header">
+                        <h2>Hubungi Kami Langsung</h2>
+                        <p>Kirim pesan untuk order cetak, tanya ketersediaan ATK, atau kirim file dokumen.</p>
+                    </div>
+
+                    <div class="contact-items-list">
+                        <!-- WhatsApp Card -->
+                        <a href="https://wa.me/6282329426612?text=Halo%20Restubunda,%20saya%20ingin%20tanya%20layanan%20fotokopi/print"
+                            target="_blank" rel="noopener noreferrer" class="contact-item item-wa">
+                            <div class="icon-box icon-wa">
+                                <img class="icon" src="img/wa.png" alt="WhatsApp">
+                            </div>
+                            <div class="contact-text">
+                                <div class="label-row">
+                                    <span class="label">WhatsApp Resmi</span>
+                                    <span class="badge-action">Chat <i class="fa-solid fa-arrow-right"></i></span>
+                                </div>
+                                <p class="contact-val">0823-2942-6612</p>
+                            </div>
+                        </a>
+
+                        <!-- Gmail Card -->
+                        <a href="mailto:ekasyafrinonazhifan@gmail.com" class="contact-item item-gmail">
+                            <div class="icon-box icon-gmail">
+                                <img class="icon" src="img/gmail.png" alt="Gmail">
+                            </div>
+                            <div class="contact-text">
+                                <div class="label-row">
+                                    <span class="label">Email Dokumen</span>
+                                    <span class="badge-action">Kirim <i class="fa-solid fa-arrow-right"></i></span>
+                                </div>
+                                <p class="contact-val">ekasyafrinonazhifan@gmail.com</p>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="contact-note">
+                        <i class="fa-solid fa-circle-info"></i>
+                        <span>File dapat dikirimkan langsung lewat WhatsApp / Email untuk dicetak tanpa perlu antre lama.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <p>&copy; 2026 Restubunda Copy Center. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button (Fitur 4) -->
+    <a href="https://wa.me/6282329426612?text=Halo%20Restubunda,%20saya%20ingin%20tanya%20layanan%20fotokopi/print"
+        target="_blank" rel="noopener noreferrer" class="floating-wa" title="Chat WhatsApp Restubunda">
+        <i class="fa-brands fa-whatsapp"></i>
+        <span class="wa-tooltip">Chat WhatsApp</span>
+    </a>
+
+    <!-- Scroll to Top Button (Fitur 4) -->
+    <button id="scrollTopBtn" class="scroll-top-btn" aria-label="Kembali ke atas" title="Kembali ke atas">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
     <script src="app.js"></script>
 </body>

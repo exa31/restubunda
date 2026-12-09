@@ -1,0 +1,12 @@
+.git
+.gitignore
+.github
+.DS_Store
+.ci.yaml
+Dockerfile
+nginx.conf
+README.md
+*.map
+*.scss
+*-raw.jpg
+*-raw.png

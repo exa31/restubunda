@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://restubunda.eka-dev.cloud/sitemap.xml

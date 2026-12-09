@@ -4,264 +4,699 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Restubunda Copy Center</title>
+    <meta name="color-scheme" content="light dark">
+    <script>
+        (function () {
+            try {
+                var saved = localStorage.getItem('restubunda_color_scheme');
+                if (saved === 'light' || saved === 'dark') {
+                    document.querySelector('meta[name="color-scheme"]').content = saved;
+                    document.documentElement.setAttribute('data-theme', saved);
+                }
+            } catch (e) {}
+        })();
+    </script>
+
+    <!-- Primary SEO Meta Tags -->
+    <title>Restu Bunda Copy Center — Fotokopi Warna A3+, Print, Undangan, Buku Yasin &amp; ATK Tegal</title>
+    <meta name="description" content="Restu Bunda Copy Center melayani fotokopi warna A3+, print dokumen, bikin undangan walimatul &amp; warna tebal, cetak buku yasin, cetak foto, scan dokumen, ATK, dan penjilidan rapi di Tegal. Kirim file via WhatsApp tanpa antre lama.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" content="#1e3a8a">
+    <link rel="canonical" href="https://restubunda.eka-dev.cloud/">
+
+    <!-- Open Graph / WhatsApp / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="id_ID">
+    <meta property="og:site_name" content="Restu Bunda Copy Center">
+    <meta property="og:title" content="Restu Bunda Copy Center — Fotokopi Warna A3+, Undangan, Buku Yasin &amp; ATK">
+    <meta property="og:description" content="Terima fotokopi &amp; print warna A3+, bikin undangan biasa (walimatul) hingga warna kertas tebal, cetak buku yasin, cetak foto, scan dokumen, ATK &amp; penjilidan. Kirim file lewat WhatsApp!">
+    <meta property="og:url" content="https://restubunda.eka-dev.cloud/">
+    <meta property="og:image" content="https://restubunda.eka-dev.cloud/img/og-cover.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Restu Bunda Copy Center — Fotokopi Warna A3+ dan Percetakan">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Restu Bunda Copy Center — Fotokopi Warna A3+, Undangan &amp; Buku Yasin">
+    <meta name="twitter:description" content="Fotokopi &amp; print warna A3+, undangan walimatul &amp; warna kertas tebal, cetak buku yasin, cetak foto, scan dokumen, ATK &amp; penjilidan.">
+    <meta name="twitter:image" content="https://restubunda.eka-dev.cloud/img/og-cover.jpg">
+
+    <!-- Icons & Web Manifest -->
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="manifest" href="/site.webmanifest">
+
+    <!-- Performance: Preconnect & Preload LCP Hero Image -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="image" href="img/header.webp" type="image/webp" fetchpriority="high">
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Oleo+Script:wght@700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link rel="stylesheet" href="app.css">
+
+    <!-- Structured Data (JSON-LD): LocalBusiness + FAQPage -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "LocalBusiness",
+          "@id": "https://restubunda.eka-dev.cloud/#business",
+          "name": "Restu Bunda Copy Center",
+          "alternateName": "Photo Copy Restu Bunda",
+          "description": "Penyedia layanan fotokopi warna A3+, print dokumen, cetak foto, pembuatan undangan biasa (walimatul) dan undangan warna kertas tebal, cetak buku yasin, scan dokumen, alat tulis kantor (ATK), dan penjilidan di Tegal.",
+          "url": "https://restubunda.eka-dev.cloud/",
+          "image": "https://restubunda.eka-dev.cloud/img/og-cover.jpg",
+          "telephone": "+62-823-2942-6612",
+          "email": "ekasyafrinonazhifan@gmail.com",
+          "priceRange": "$",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Tegal",
+            "addressRegion": "Jawa Tengah",
+            "addressCountry": "ID"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": -6.9218623,
+            "longitude": 109.1857714
+          },
+          "hasMap": "https://www.google.com/maps/place/Photo+Copy+Restu+Bunda/@-6.9219009,109.1855912,21z/data=!4m12!1m5!3m4!2zNsKwNTUnMjEuNiJTIDEwOcKwMTEnMDMuMCJF!8m2!3d-6.9226621!4d109.1841666!3m5!1s0x2e6fb9e2c1af2a3b:0x15a7f97b47c368c!8m2!3d-6.9218623!4d109.1857714!16s%2Fg%2F11f7899073",
+          "areaServed": {
+            "@type": "AdministrativeArea",
+            "name": "Tegal, Jawa Tengah"
+          },
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Layanan Fotokopi, Percetakan A3+ & ATK Restu Bunda",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Fotokopi & Print Warna A3+",
+                  "description": "Fotokopi dan print warna maupun hitam-putih ukuran A4, F4, hingga A3+ dengan hasil tajam dan pilihan jenis kertas beragam."
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Bikin Undangan (Biasa & Warna Kertas Tebal)",
+                  "description": "Pembuatan undangan biasa/ekonomis untuk walimatul ursy, tahlil, syukuran, hingga undangan warna dengan kertas tebal/keras."
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Cetak Buku Yasin",
+                  "description": "Layanan cetak buku Yasin dan tahlil dengan hasil cetak jelas dan penjilidan rapi."
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Cetak Foto & Scan Dokumen",
+                  "description": "Cetak pas foto berbagai ukuran, cetak foto warna, serta scan dokumen ke format digital PDF atau gambar."
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Penjilidan",
+                  "description": "Jasa penjilidan Softcover, Hardcover/skripsi dengan tulisan emas/silver (emboss), dan jilid lakban."
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Alat Tulis Kantor (ATK)",
+                  "description": "Perlengkapan alat tulis kantor dan sekolah seperti buku, binder, pulpen, pensil, map arsip, penggaris, lem, dan kebutuhan lainnya."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://restubunda.eka-dev.cloud/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Apakah bisa kirim file terlebih dahulu lewat WhatsApp?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Bisa. Anda dapat mengirimkan dokumen dalam format PDF, Word, atau file gambar ke WhatsApp kami di 0823-2942-6612 atau email. Dokumen akan langsung kami proses cetak sehingga Anda tinggal mengambilnya saat sudah jadi tanpa harus antre lama."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Apakah tersedia fotokopi dan percetakan warna ukuran A3+?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Tersedia. Restu Bunda Copy Center melayani fotokopi warna dan print dari ukuran A4, F4 (Folio), hingga A3+ baik hitam-putih maupun full color dengan pilihan kertas tipis, tebal, maupun berwarna."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Undangan apa saja yang bisa dibuat di Restu Bunda?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Kami melayani pembuatan undangan biasa/ekonomis untuk acara walimatul ursy, tahlil, khitanan, atau syukuran, hingga undangan warna dengan bahan kertas tebal/keras sesuai kebutuhan acara Anda."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Apakah melayani cetak buku Yasin, cetak foto, dan scan dokumen?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ya, kami menerima cetak buku Yasin, cetak foto (pas foto maupun foto warna), serta scan dokumen ke format digital (PDF/JPG) yang bisa langsung dikirimkan kembali ke WhatsApp atau email Anda."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Jenis penjilidan apa saja yang dilayani?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Kami melayani penjilidan Softcover, Hardcover/skripsi dengan tulisan emas/silver (emboss) sesuai standar kampus, serta jilid lakban dengan berbagai pilihan ketebalan dokumen."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Apakah fotokopi dan print dokumen bisa langsung ditunggu?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Bisa. Untuk fotokopi dokumen, print tugas, scan dokumen, cetak foto, dan jilid lakban dapat langsung ditunggu di toko kami dengan pengerjaan cepat dan rapi."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
 </head>
 
 <body>
+    <a href="#main-content" class="skip-link">Langsung ke konten utama</a>
+
     <!-- Navbar -->
-    <nav class="navbar" id="mainNavbar">
+    <nav class="navbar" id="mainNavbar" aria-label="Navigasi Utama">
         <div class="nav-container">
             <div class="logo-section">
-                <a href="#header" class="logo">Restubunda</a>
+                <a href="#header" class="logo" aria-label="Beranda Restu Bunda Copy Center">Restu Bunda</a>
             </div>
 
             <div class="nav-right-group">
                 <div class="right" id="navMenu">
-                    <a href="#about" class="nav-link">About</a>
-                    <a href="#product" class="nav-link">Our Product</a>
+                    <a href="#tentang" class="nav-link">Tentang Kami</a>
+                    <a href="#layanan" class="nav-link">Layanan</a>
+                    <a href="#cara-pesan" class="nav-link">Cara Pesan</a>
                     <a href="#faq" class="nav-link">FAQ</a>
-                    <a href="#contact" class="nav-link">Contact</a>
+                    <a href="#kontak" class="nav-link">Lokasi &amp; Kontak</a>
                 </div>
 
-                <!-- Dark / Light Mode Toggle Button -->
-                <button id="themeToggle" class="theme-toggle-btn" aria-label="Ganti Mode Gelap/Terang" title="Ganti Mode Gelap/Terang">
-                    <i class="fa-solid fa-moon"></i>
+                <!-- Theme Toggle Button (2-state synced with system preference) -->
+                <button type="button" id="themeToggle" class="theme-toggle-btn" aria-label="Ganti tema terang atau gelap" title="Ganti Tema Terang / Gelap">
+                    <svg class="icon-svg icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+                    </svg>
+                    <svg class="icon-svg icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="4"/>
+                        <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+                    </svg>
                 </button>
 
                 <!-- Mobile Nav Toggle -->
-                <div class="toggle-nav" id="navToggle" aria-label="Toggle Navigation">
-                    <i class="fa-solid fa-bars openNav active-nav"></i>
-                    <i class="fa-solid fa-xmark closeNav"></i>
-                </div>
+                <button type="button" class="toggle-nav" id="navToggle" aria-label="Buka menu navigasi" aria-controls="navMenu" aria-expanded="false">
+                    <svg class="icon-svg openNav" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+                        <path d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                    <svg class="icon-svg closeNav" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+                        <path d="M18 6 6 18M6 6l12 12"/>
+                    </svg>
+                </button>
             </div>
         </div>
     </nav>
 
-    <!-- Header Section -->
-    <header id="header">
-        <div class="header-overlay"></div>
-        <div class="content-header reveal">
-            <h1 class="name">Restubunda Copy Center</h1>
+    <!-- Hero Section -->
+    <header id="header" class="hero">
+        <picture class="hero-bg-picture" aria-hidden="true">
+            <source type="image/webp" srcset="img/header.webp">
+            <img src="img/header.jpg" alt="" class="hero-bg-img" width="1600" height="900" fetchpriority="high" decoding="async">
+        </picture>
+        <div class="header-overlay" aria-hidden="true"></div>
+
+        <div class="content-header">
+            <span class="hero-pill">
+                <span class="pill-dot" aria-hidden="true"></span>
+                Tersedia Fotokopi &amp; Percetakan Warna A3+
+            </span>
+            <h1 class="name">Restu Bunda Copy Center</h1>
             <p class="text-header">
-                Ayo datang ke Restubunda Copy Center, copy dokumen anda dan lengkapi alat tulis kantor anda.
+                Layanan <strong>Fotokopi Warna A3+</strong>, Print, Cetak Foto, Bikin Undangan (Biasa &amp; Warna Tebal), Cetak Buku Yasin, Scan Dokumen, Penjilidan, dan ATK lengkap. Kirim file via WhatsApp, cetak rapi tanpa antre lama.
             </p>
+
             <div class="btn-header">
-                <a href="#about"><button class="btn-primary">About Us</button></a>
-                <a href="#contact"><button class="btn-second">Contact Us</button></a>
+                <a href="https://wa.me/6282329426612?text=Halo%20Restu%20Bunda,%20saya%20ingin%20tanya%20atau%20kirim%20file%20untuk%20cetak/fotokopi."
+                    target="_blank" rel="noopener noreferrer" class="btn-primary">
+                    <svg class="btn-icon" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+                        <path d="M20.52 3.48A11.82 11.82 0 0 0 12.06 0C5.46 0 .1 5.37.1 11.96c0 2.1.55 4.16 1.6 5.97L0 24l6.24-1.64a11.9 11.9 0 0 0 5.82 1.48h.01c6.6 0 11.96-5.37 11.96-11.96 0-3.2-1.25-6.2-3.51-8.4ZM12.06 21.8h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.22-3.7.97.99-3.61-.24-.37a9.84 9.84 0 0 1-1.52-5.24c0-5.46 4.44-9.9 9.9-9.9 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.46-4.44 9.85-9.92 9.85Zm5.43-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.8-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.3 1.27.49 1.7.62.71.23 1.36.2 1.88.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z"/>
+                    </svg>
+                    Kirim File via WhatsApp
+                </a>
+                <a href="#layanan" class="btn-second">Lihat Semua Layanan</a>
             </div>
+
+            <ul class="hero-highlights" aria-label="Keunggulan layanan">
+                <li>
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                    Cetak Warna hingga A3+
+                </li>
+                <li>
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                    Undangan Biasa &amp; Kertas Tebal
+                </li>
+                <li>
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                    Bisa Kirim File Lewat WA
+                </li>
+            </ul>
         </div>
     </header>
 
-    <!-- About Section -->
-    <section id="about" class="reveal">
-        <div class="content-about">
-            <span class="badge-subtitle">TENTANG KAMI</span>
-            <h1 class="name">Restubunda Copy Center</h1>
-            <p class="description">
-                Restubunda Copy Center adalah penyedia layanan yang bergerak di bidang fotokopi, percetakan digital, penjilidan, dan perlengkapan kantor. Kami menyediakan berbagai jenis layanan penggandaan dokumen sesuai kebutuhan Anda dengan hasil yang bersih, cepat, dan presisi. Kami juga menyediakan berbagai alat tulis kantor (ATK) lengkap untuk kebutuhan sekolah, kuliah, dan perkantoran. Kami siap melayani Anda dengan ramah dan tulus.
-            </p>
-        </div>
-        <div class="img-header">
-            <img src="img/hero-banner.jpg" alt="Restubunda Copy Center">
-        </div>
-    </section>
+    <main id="main-content">
+        <!-- About & A3+ Spotlight Section -->
+        <section id="tentang" class="section-about reveal" aria-labelledby="about-heading">
+            <div class="container about-grid">
+                <div class="content-about">
+                    <span class="badge-subtitle">Tentang Kami</span>
+                    <h2 id="about-heading" class="section-heading">Solusi Fotokopi Warna A3+, Percetakan &amp; ATK Terpercaya</h2>
+                    <p class="description">
+                        <strong>Restu Bunda Copy Center</strong> melayani kebutuhan fotokopi, percetakan warna ukuran hingga <strong>A3+</strong>, cetak undangan, cetak buku Yasin, cetak foto, scan dokumen, penjilidan, serta perlengkapan alat tulis kantor (ATK) dan sekolah.
+                    </p>
+                    <p class="description">
+                        Baik untuk kebutuhan tugas sekolah, skripsi kampus, dokumen kantor, maupun persiapan acara keluarga seperti walimatul ursy dan tahlilan, kami siap melayani dengan hasil cetak bersih, tajam, rapi, dan pelayanan yang ramah.
+                    </p>
 
-    <!-- Our Product Section -->
-    <section id="product">
-        <div class="product-title-wrap reveal">
-            <span class="badge-subtitle">LAYANAN & PRODUK</span>
-            <h1 class="product-header">Our Product</h1>
-        </div>
-        <div class="card-products">
-            <!-- Product 1: Alat Tulis Kantor -->
-            <div class="product-type reveal">
-                <div class="img-wrapper">
-                    <img class="img-product" src="img/product-atk.jpg" alt="Alat Tulis Kantor">
-                </div>
-                <h2 class="name-product">Alat Tulis Kantor</h2>
-                <p class="description-product">
-                    Menyediakan berbagai alat tulis kantor dan sekolah seperti buku, binder, pulpen gel, pensil, map arsip, penggaris, penghapus, lem, dan kebutuhan kantor lainnya.
-                </p>
-            </div>
-
-            <!-- Product 2: Print & Fotocopy -->
-            <div class="product-type reveal">
-                <div class="img-wrapper">
-                    <img class="img-product" src="img/product-print.jpg" alt="Print & Fotocopy">
-                </div>
-                <h2 class="name-product">Print & Fotocopy</h2>
-                <p class="description-product">
-                    Melayani fotocopy dari ukuran kertas A4, F4, hingga A3, dan print dengan ukuran A4 dan F4. Jenis kertas beragam ada yang tebal, tipis, putih, dan berwarna.
-                </p>
-            </div>
-
-            <!-- Product 3: Penjilidan -->
-            <div class="product-type reveal">
-                <div class="img-wrapper">
-                    <img class="img-product" src="img/product-jilid.jpg" alt="Penjilidan">
-                </div>
-                <h2 class="name-product">Penjilidan</h2>
-                <p class="description-product">
-                    Melayani penjilidan buku Seperti Softcover, Hardcover/skripsi, dan lakban dengan bermacam-macam ketebalan.
-                </p>
-            </div>
-        </div>
-    </section>
-
-    <!-- FAQ Section (Fitur 3) -->
-    <section id="faq" class="reveal">
-        <div class="faq-container">
-            <div class="product-title-wrap">
-                <span class="badge-subtitle">TANYA JAWAB</span>
-                <h1 class="product-header">Pertanyaan yang Sering Diajukan</h1>
-            </div>
-            <div class="faq-accordion">
-                <div class="faq-item active">
-                    <button class="faq-question" aria-expanded="true">
-                        <span>Apakah bisa kirim file terlebih dahulu lewat WhatsApp?</span>
-                        <i class="fa-solid fa-chevron-down faq-icon"></i>
-                    </button>
-                    <div class="faq-answer">
-                        <p>Bisa. Anda dapat mengirimkan dokumen dalam format PDF atau Word ke WhatsApp kami. Dokumen akan langsung kami proses cetak sehingga Anda tinggal mengambilnya saat sudah jadi tanpa harus antre lama.</p>
-                    </div>
-                </div>
-
-                <div class="faq-item">
-                    <button class="faq-question" aria-expanded="false">
-                        <span>Ukuran kertas apa saja yang tersedia untuk fotokopi dan print?</span>
-                        <i class="fa-solid fa-chevron-down faq-icon"></i>
-                    </button>
-                    <div class="faq-answer">
-                        <p>Kami menyediakan berbagai ukuran kertas seperti A4, F4 (Folio), hingga A3, baik cetak hitam-putih maupun warna dengan pilihan kertas tebal, tipis, maupun berwarna.</p>
-                    </div>
-                </div>
-
-                <div class="faq-item">
-                    <button class="faq-question" aria-expanded="false">
-                        <span>Jenis penjilidan apa saja yang dilayani?</span>
-                        <i class="fa-solid fa-chevron-down faq-icon"></i>
-                    </button>
-                    <div class="faq-answer">
-                        <p>Kami melayani penjilidan Softcover, Hardcover/skripsi dengan tulisan emas/silver (emboss) sesuai standar kampus, serta jilid lakban dengan berbagai pilihan ketebalan dokumen.</p>
-                    </div>
-                </div>
-
-                <div class="faq-item">
-                    <button class="faq-question" aria-expanded="false">
-                        <span>Apakah fotokopi dan print dokumen bisa langsung ditunggu?</span>
-                        <i class="fa-solid fa-chevron-down faq-icon"></i>
-                    </button>
-                    <div class="faq-answer">
-                        <p>Bisa. Untuk fotokopi dokumen, print tugas, dan penjilidan lakban dapat langsung ditunggu di toko kami dengan pengerjaan cepat dan rapi.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="reveal">
-        <div class="contact-container">
-            <div class="product-title-wrap text-center">
-                <span class="badge-subtitle">LOKASI & KONTAK</span>
-                <h1 class="product-header">Contact Us</h1>
-                <p class="contact-lead">Silakan datang langsung ke toko kami atau hubungi kami melalui saluran berikut.</p>
-            </div>
-
-            <div class="card-contacts">
-                <!-- Map Panel with Header Action Bar -->
-                <div class="contact-map-wrapper">
-                    <div class="map-topbar">
-                        <div class="map-status">
-                            <span class="map-pin-dot"></span>
-                            <span class="map-title-text">Photo Copy Restu Bunda</span>
+                    <div class="about-features">
+                        <div class="about-feature-item">
+                            <span class="feature-icon" aria-hidden="true">A3+</span>
+                            <div>
+                                <h3>Mesin Warna A3+</h3>
+                                <p>Mendukung fotokopi &amp; print warna ukuran A4, F4, hingga A3+.</p>
+                            </div>
                         </div>
-                        <a href="https://www.google.com/maps/place/Photo+Copy+Restu+Bunda/@-6.9219009,109.1855912,21z/data=!4m12!1m5!3m4!2zNsKwNTUnMjEuNiJTIDEwOcKwMTEnMDMuMCJF!8m2!3d-6.9226621!4d109.1841666!3m5!1s0x2e6fb9e2c1af2a3b:0x15a7f97b47c368c!8m2!3d-6.9218623!4d109.1857714!16s%2Fg%2F11f7899073?entry=ttu" target="_blank" rel="noopener noreferrer" class="map-route-btn">
-                            <i class="fa-solid fa-diamond-turn-right"></i> Buka Rute Peta
-                        </a>
+                        <div class="about-feature-item">
+                            <span class="feature-icon" aria-hidden="true">WA</span>
+                            <div>
+                                <h3>Cetak Tanpa Antre</h3>
+                                <p>Kirim file PDF/Word via WhatsApp atau Email, tinggal ambil saat selesai.</p>
+                            </div>
+                        </div>
                     </div>
-                    <iframe
-                        title="Lokasi Google Maps Restubunda Copy Center"
-                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1980.3657674055994!2d109.18416660294503!3d-6.922662052246024!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6fb9e2c1af2a3b%3A0x15a7f97b47c368c!2sPhoto%20Copy%20Restu%20Bunda!5e0!3m2!1sen!2sid!4v1715592126985!5m2!1sen!2sid"
-                        width="100%" height="390" style="border:0;" allowfullscreen="" loading="lazy"
-                        referrerpolicy="no-referrer-when-downgrade">
-                    </iframe>
                 </div>
 
-                <!-- Contact Description & Interactive Items -->
-                <div class="contact-description">
-                    <div class="contact-desc-header">
-                        <h2>Hubungi Kami Langsung</h2>
-                        <p>Kirim pesan untuk order cetak, tanya ketersediaan ATK, atau kirim file dokumen.</p>
+                <div class="img-header">
+                    <picture>
+                        <source type="image/webp" srcset="img/hero-banner.webp">
+                        <img src="img/hero-banner.jpg" alt="Interior Restu Bunda Copy Center dengan mesin fotokopi warna A3+ dan rak alat tulis kantor" width="1200" height="675" loading="lazy" decoding="async">
+                    </picture>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services / Products Section -->
+        <section id="layanan" class="section-services" aria-labelledby="services-heading">
+            <div class="container">
+                <div class="section-title-wrap reveal">
+                    <span class="badge-subtitle">Layanan &amp; Produk</span>
+                    <h2 id="services-heading" class="section-heading">Layanan Lengkap Restu Bunda</h2>
+                    <p class="section-lead">Semua kebutuhan fotokopi warna A3+, percetakan undangan, buku Yasin, cetak foto, scan, penjilidan, hingga ATK tersedia dalam satu tempat.</p>
+                </div>
+
+                <div class="card-products">
+                    <!-- Service 1: Fotokopi & Print Warna A3+ -->
+                    <article class="product-type featured-card reveal">
+                        <div class="img-wrapper">
+                            <span class="service-tag tag-accent">Unggulan A3+</span>
+                            <picture>
+                                <source type="image/webp" srcset="img/product-print.webp">
+                                <img class="img-product" src="img/product-print.jpg" alt="Mesin fotokopi dan print warna A3+ Restu Bunda Copy Center" width="800" height="600" loading="lazy" decoding="async">
+                            </picture>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="name-product">Fotokopi &amp; Print Warna A3+</h3>
+                            <p class="description-product">
+                                Melayani fotokopi dan print hitam-putih maupun full color dari ukuran A4, F4 (Folio), hingga <strong>A3+</strong>. Tersedia pilihan kertas tipis, tebal, putih, maupun berwarna dengan hasil cetak tajam.
+                            </p>
+                            <a href="https://wa.me/6282329426612?text=Halo%20Restu%20Bunda,%20saya%20ingin%20tanya%20layanan%20Fotokopi%20/%20Print%20Warna%20A3%2B." target="_blank" rel="noopener noreferrer" class="card-cta">
+                                Tanya / Kirim File
+                                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Service 2: Bikin Undangan -->
+                    <article class="product-type reveal">
+                        <div class="img-wrapper">
+                            <span class="service-tag">Biasa &amp; Kertas Tebal</span>
+                            <picture>
+                                <source type="image/webp" srcset="img/product-undangan.webp">
+                                <img class="img-product" src="img/product-undangan.jpg" alt="Contoh undangan biasa walimatul dan undangan warna kertas tebal keras" width="800" height="600" loading="lazy" decoding="async">
+                            </picture>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="name-product">Bikin Undangan</h3>
+                            <p class="description-product">
+                                Menerima pembuatan <strong>undangan biasa</strong> (walimatul ursy, tahlil, syukuran, khitanan) hingga <strong>undangan warna dengan kertas tebal/keras</strong>. Rapi, jelas, dan bisa konsultasi desain terlebih dahulu.
+                            </p>
+                            <a href="https://wa.me/6282329426612?text=Halo%20Restu%20Bunda,%20saya%20ingin%20tanya%20pembuatan%20Undangan%20(biasa%20/%20warna%20kertas%20tebal)." target="_blank" rel="noopener noreferrer" class="card-cta">
+                                Konsultasi Undangan
+                                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Service 3: Cetak Buku Yasin -->
+                    <article class="product-type reveal">
+                        <div class="img-wrapper">
+                            <span class="service-tag">Percetakan</span>
+                            <picture>
+                                <source type="image/webp" srcset="img/product-yasin.webp">
+                                <img class="img-product" src="img/product-yasin.jpg" alt="Cetak buku Yasin dan tahlil dengan sampul rapi" width="800" height="600" loading="lazy" decoding="async">
+                            </picture>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="name-product">Cetak Buku Yasin</h3>
+                            <p class="description-product">
+                                Melayani cetak buku Yasin &amp; tahlil untuk mengenang almarhum/almarhumah dengan teks Arab &amp; terjemahan yang jelas, pilihan cover rapi, serta bisa menyertakan foto dan daftar keluarga.
+                            </p>
+                            <a href="https://wa.me/6282329426612?text=Halo%20Restu%20Bunda,%20saya%20ingin%20tanya%20Cetak%20Buku%20Yasin." target="_blank" rel="noopener noreferrer" class="card-cta">
+                                Tanya Buku Yasin
+                                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Service 4: Cetak Foto & Scan Dokumen -->
+                    <article class="product-type reveal">
+                        <div class="img-wrapper">
+                            <span class="service-tag">Digital &amp; Foto</span>
+                            <picture>
+                                <source type="image/webp" srcset="img/product-foto-scan.webp">
+                                <img class="img-product" src="img/product-foto-scan.jpg" alt="Layanan cetak pas foto, foto warna, dan scan dokumen digital" width="800" height="600" loading="lazy" decoding="async">
+                            </picture>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="name-product">Cetak Foto &amp; Scan Dokumen</h3>
+                            <p class="description-product">
+                                Melayani <strong>cetak foto</strong> warna (pas foto berbagai ukuran hingga foto cetak) serta <strong>scan dokumen</strong> ke file PDF atau JPG berkualitas jernih untuk keperluan administrasi, lamaran, dan arsip.
+                            </p>
+                            <a href="https://wa.me/6282329426612?text=Halo%20Restu%20Bunda,%20saya%20ingin%20tanya%20Cetak%20Foto%20/%20Scan%20Dokumen." target="_blank" rel="noopener noreferrer" class="card-cta">
+                                Pesan via WhatsApp
+                                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Service 5: Penjilidan -->
+                    <article class="product-type reveal">
+                        <div class="img-wrapper">
+                            <span class="service-tag">Finishing</span>
+                            <picture>
+                                <source type="image/webp" srcset="img/product-jilid.webp">
+                                <img class="img-product" src="img/product-jilid.jpg" alt="Penjilidan Softcover, Hardcover skripsi, dan lakban rapi" width="800" height="600" loading="lazy" decoding="async">
+                            </picture>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="name-product">Penjilidan Dokumen &amp; Skripsi</h3>
+                            <p class="description-product">
+                                Melayani penjilidan buku dan laporan seperti <strong>Softcover</strong>, <strong>Hardcover / skripsi</strong> dengan tulisan emas/silver (emboss), serta <strong>jilid lakban</strong> untuk berbagai ketebalan dokumen.
+                            </p>
+                            <a href="https://wa.me/6282329426612?text=Halo%20Restu%20Bunda,%20saya%20ingin%20tanya%20layanan%20Penjilidan." target="_blank" rel="noopener noreferrer" class="card-cta">
+                                Tanya Penjilidan
+                                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Service 6: Alat Tulis Kantor (ATK) -->
+                    <article class="product-type reveal">
+                        <div class="img-wrapper">
+                            <span class="service-tag">Sekolah &amp; Kantor</span>
+                            <picture>
+                                <source type="image/webp" srcset="img/product-atk.webp">
+                                <img class="img-product" src="img/product-atk.jpg" alt="Perlengkapan alat tulis kantor dan sekolah ATK lengkap" width="800" height="600" loading="lazy" decoding="async">
+                            </picture>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="name-product">Alat Tulis Kantor (ATK)</h3>
+                            <p class="description-product">
+                                Menyediakan berbagai perlengkapan alat tulis kantor dan sekolah seperti buku tulis, binder, pulpen gel, pensil, map arsip, penggaris, penghapus, lem, dan kebutuhan harian lainnya.
+                            </p>
+                            <a href="https://wa.me/6282329426612?text=Halo%20Restu%20Bunda,%20saya%20ingin%20tanya%20ketersediaan%20ATK." target="_blank" rel="noopener noreferrer" class="card-cta">
+                                Cek Stok ATK
+                                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- How to Order Section -->
+        <section id="cara-pesan" class="section-steps reveal" aria-labelledby="steps-heading">
+            <div class="container">
+                <div class="section-title-wrap">
+                    <span class="badge-subtitle">Praktis &amp; Cepat</span>
+                    <h2 id="steps-heading" class="section-heading">Cara Pesan Tanpa Antre Lama</h2>
+                    <p class="section-lead">Kirim dokumen dari rumah atau kantor, kami proses langsung dan Anda tinggal ambil di toko.</p>
+                </div>
+
+                <ol class="steps-grid">
+                    <li class="step-card">
+                        <span class="step-number" aria-hidden="true">01</span>
+                        <h3>Kirim File atau Konsultasi</h3>
+                        <p>Kirim file PDF/Word/foto via WhatsApp ke <strong>0823-2942-6612</strong> atau email, atau konsultasikan jenis undangan &amp; buku Yasin Anda.</p>
+                    </li>
+                    <li class="step-card">
+                        <span class="step-number" aria-hidden="true">02</span>
+                        <h3>Konfirmasi Detail Cetak</h3>
+                        <p>Sebutkan ukuran kertas (A4, F4, A3+), hitam-putih/warna, jumlah rangkap, serta pilihan kertas atau penjilidan yang diinginkan.</p>
+                    </li>
+                    <li class="step-card">
+                        <span class="step-number" aria-hidden="true">03</span>
+                        <h3>Proses Cepat &amp; Siap Diambil</h3>
+                        <p>Pesanan langsung kami kerjakan dengan rapi. Anda tinggal datang ke toko Restu Bunda untuk mengambil hasilnya.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- FAQ Section (Native accessible <details> accordion) -->
+        <section id="faq" class="section-faq reveal" aria-labelledby="faq-heading">
+            <div class="faq-container">
+                <div class="section-title-wrap">
+                    <span class="badge-subtitle">Tanya Jawab</span>
+                    <h2 id="faq-heading" class="section-heading">Pertanyaan yang Sering Diajukan</h2>
+                </div>
+
+                <div class="faq-accordion">
+                    <details class="faq-item" open>
+                        <summary class="faq-question">
+                            <span>Apakah bisa kirim file terlebih dahulu lewat WhatsApp?</span>
+                        </summary>
+                        <div class="faq-answer">
+                            <p>Bisa. Anda dapat mengirimkan dokumen dalam format PDF, Word, atau file gambar ke WhatsApp kami di <strong>0823-2942-6612</strong> atau email. Dokumen akan langsung kami proses cetak sehingga Anda tinggal mengambilnya saat sudah jadi tanpa harus antre lama.</p>
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary class="faq-question">
+                            <span>Apakah tersedia fotokopi dan percetakan warna ukuran A3+?</span>
+                        </summary>
+                        <div class="faq-answer">
+                            <p>Tersedia. Restu Bunda Copy Center melayani fotokopi warna dan print dari ukuran A4, F4 (Folio), hingga <strong>A3+</strong>, baik cetak hitam-putih maupun full color dengan pilihan kertas tebal, tipis, maupun berwarna.</p>
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary class="faq-question">
+                            <span>Undangan apa saja yang bisa dibuat di Restu Bunda?</span>
+                        </summary>
+                        <div class="faq-answer">
+                            <p>Kami melayani pembuatan <strong>undangan biasa/ekonomis</strong> (seperti undangan walimatul ursy, tahlil, khitanan, dan syukuran) hingga <strong>undangan warna dengan bahan kertas tebal/keras</strong> sesuai kebutuhan acara Anda.</p>
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary class="faq-question">
+                            <span>Apakah melayani cetak buku Yasin, cetak foto, dan scan dokumen?</span>
+                        </summary>
+                        <div class="faq-answer">
+                            <p>Ya, kami menerima cetak buku Yasin &amp; tahlil, cetak foto (pas foto maupun foto warna), serta scan dokumen ke format digital (PDF/JPG) yang bisa langsung dikirimkan ke WhatsApp atau email Anda.</p>
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary class="faq-question">
+                            <span>Jenis penjilidan apa saja yang dilayani?</span>
+                        </summary>
+                        <div class="faq-answer">
+                            <p>Kami melayani penjilidan <strong>Softcover</strong>, <strong>Hardcover/skripsi</strong> dengan tulisan emas/silver (emboss) sesuai standar kampus, serta <strong>jilid lakban</strong> dengan berbagai pilihan ketebalan dokumen.</p>
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary class="faq-question">
+                            <span>Apakah fotokopi dan print dokumen bisa langsung ditunggu?</span>
+                        </summary>
+                        <div class="faq-answer">
+                            <p>Bisa. Untuk fotokopi dokumen, print tugas, scan dokumen, cetak foto, dan penjilidan lakban dapat langsung ditunggu di toko kami dengan pengerjaan cepat dan rapi.</p>
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact & Location Section -->
+        <section id="kontak" class="section-contact reveal" aria-labelledby="contact-heading">
+            <div class="container">
+                <div class="section-title-wrap">
+                    <span class="badge-subtitle">Lokasi &amp; Kontak</span>
+                    <h2 id="contact-heading" class="section-heading">Kunjungi atau Hubungi Kami</h2>
+                    <p class="section-lead">Datang langsung ke toko Photo Copy Restu Bunda atau kirim file dokumen Anda melalui WhatsApp &amp; Email.</p>
+                </div>
+
+                <div class="card-contacts">
+                    <!-- Map Panel -->
+                    <div class="contact-map-wrapper">
+                        <div class="map-topbar">
+                            <div class="map-status">
+                                <span class="map-pin-dot" aria-hidden="true"></span>
+                                <span class="map-title-text">Photo Copy Restu Bunda — Tegal</span>
+                            </div>
+                            <a href="https://www.google.com/maps/place/Photo+Copy+Restu+Bunda/@-6.9219009,109.1855912,21z/data=!4m12!1m5!3m4!2zNsKwNTUnMjEuNiJTIDEwOcKwMTEnMDMuMCJF!8m2!3d-6.9226621!4d109.1841666!3m5!1s0x2e6fb9e2c1af2a3b:0x15a7f97b47c368c!8m2!3d-6.9218623!4d109.1857714!16s%2Fg%2F11f7899073?entry=ttu"
+                                target="_blank" rel="noopener noreferrer" class="map-route-btn">
+                                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+                                Buka Rute Peta
+                            </a>
+                        </div>
+                        <iframe
+                            title="Peta Lokasi Google Maps Photo Copy Restu Bunda Tegal"
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1980.3657674055994!2d109.18416660294503!3d-6.922662052246024!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6fb9e2c1af2a3b%3A0x15a7f97b47c368c!2sPhoto%20Copy%20Restu%20Bunda!5e0!3m2!1sid!2sid!4v1715592126985!5m2!1sid!2sid"
+                            width="600" height="400" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
                     </div>
 
-                    <div class="contact-items-list">
-                        <!-- WhatsApp Card -->
-                        <a href="https://wa.me/6282329426612?text=Halo%20Restubunda,%20saya%20ingin%20tanya%20layanan%20fotokopi/print"
-                            target="_blank" rel="noopener noreferrer" class="contact-item item-wa">
-                            <div class="icon-box icon-wa">
-                                <img class="icon" src="img/wa.png" alt="WhatsApp">
-                            </div>
-                            <div class="contact-text">
-                                <div class="label-row">
-                                    <span class="label">WhatsApp Resmi</span>
-                                    <span class="badge-action">Chat <i class="fa-solid fa-arrow-right"></i></span>
-                                </div>
-                                <p class="contact-val">0823-2942-6612</p>
-                            </div>
-                        </a>
+                    <!-- Contact Card -->
+                    <div class="contact-description">
+                        <div class="contact-desc-header">
+                            <h3>Hubungi Kami Langsung</h3>
+                            <p>Kirim pesan untuk order cetak warna A3+, tanya harga undangan / buku Yasin, cek ATK, atau kirim file dokumen.</p>
+                        </div>
 
-                        <!-- Gmail Card -->
-                        <a href="mailto:ekasyafrinonazhifan@gmail.com" class="contact-item item-gmail">
-                            <div class="icon-box icon-gmail">
-                                <img class="icon" src="img/gmail.png" alt="Gmail">
-                            </div>
-                            <div class="contact-text">
-                                <div class="label-row">
-                                    <span class="label">Email Dokumen</span>
-                                    <span class="badge-action">Kirim <i class="fa-solid fa-arrow-right"></i></span>
+                        <div class="contact-items-list">
+                            <!-- WhatsApp -->
+                            <a href="https://wa.me/6282329426612?text=Halo%20Restu%20Bunda,%20saya%20ingin%20tanya%20layanan%20fotokopi/percetakan."
+                                target="_blank" rel="noopener noreferrer" class="contact-item item-wa">
+                                <div class="icon-box icon-wa">
+                                    <picture>
+                                        <source type="image/webp" srcset="img/wa.webp">
+                                        <img class="icon" src="img/wa.png" alt="WhatsApp Restu Bunda" width="28" height="28" loading="lazy">
+                                    </picture>
                                 </div>
-                                <p class="contact-val">ekasyafrinonazhifan@gmail.com</p>
-                            </div>
-                        </a>
-                    </div>
+                                <div class="contact-text">
+                                    <div class="label-row">
+                                        <span class="label">WhatsApp Resmi</span>
+                                        <span class="badge-action">Chat &rarr;</span>
+                                    </div>
+                                    <p class="contact-val">0823-2942-6612</p>
+                                </div>
+                            </a>
 
-                    <div class="contact-note">
-                        <i class="fa-solid fa-circle-info"></i>
-                        <span>File dapat dikirimkan langsung lewat WhatsApp / Email untuk dicetak tanpa perlu antre lama.</span>
+                            <!-- Email -->
+                            <a href="mailto:ekasyafrinonazhifan@gmail.com?subject=Kirim%20File%20Cetak%20-%20Restu%20Bunda" class="contact-item item-gmail">
+                                <div class="icon-box icon-gmail">
+                                    <picture>
+                                        <source type="image/webp" srcset="img/gmail.webp">
+                                        <img class="icon" src="img/gmail.png" alt="Email Dokumen Restu Bunda" width="28" height="28" loading="lazy">
+                                    </picture>
+                                </div>
+                                <div class="contact-text">
+                                    <div class="label-row">
+                                        <span class="label">Email Dokumen</span>
+                                        <span class="badge-action">Kirim &rarr;</span>
+                                    </div>
+                                    <p class="contact-val">ekasyafrinonazhifan@gmail.com</p>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="contact-note">
+                            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <circle cx="12" cy="12" r="10"/>
+                                <path d="M12 16v-4M12 8h.01"/>
+                            </svg>
+                            <span>File dapat dikirimkan langsung lewat WhatsApp atau Email untuk dicetak lebih dulu agar Anda tidak perlu antre lama.</span>
+                        </div>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
     <!-- Footer -->
     <footer class="footer">
-        <div class="footer-container">
-            <p>&copy; 2026 Restubunda Copy Center. All rights reserved.</p>
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#header" class="logo footer-logo">Restu Bunda</a>
+                <p>Fotokopi Warna A3+, Print, Cetak Foto, Undangan (Biasa &amp; Warna Tebal), Cetak Buku Yasin, Scan Dokumen, Penjilidan &amp; ATK di Tegal.</p>
+            </div>
+            <nav class="footer-links" aria-label="Tautan cepat">
+                <h4>Menu</h4>
+                <a href="#tentang">Tentang Kami</a>
+                <a href="#layanan">Layanan</a>
+                <a href="#cara-pesan">Cara Pesan</a>
+                <a href="#faq">FAQ</a>
+                <a href="#kontak">Lokasi &amp; Kontak</a>
+            </nav>
+            <div class="footer-contact">
+                <h4>Kontak</h4>
+                <p><a href="https://wa.me/6282329426612" target="_blank" rel="noopener noreferrer">WhatsApp: 0823-2942-6612</a></p>
+                <p><a href="mailto:ekasyafrinonazhifan@gmail.com">ekasyafrinonazhifan@gmail.com</a></p>
+                <p>Tegal, Jawa Tengah</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Restu Bunda Copy Center. Seluruh hak cipta dilindungi.</p>
+            </div>
         </div>
     </footer>
 
-    <!-- Floating WhatsApp Button (Fitur 4) -->
-    <a href="https://wa.me/6282329426612?text=Halo%20Restubunda,%20saya%20ingin%20tanya%20layanan%20fotokopi/print"
-        target="_blank" rel="noopener noreferrer" class="floating-wa" title="Chat WhatsApp Restubunda">
-        <i class="fa-brands fa-whatsapp"></i>
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/6282329426612?text=Halo%20Restu%20Bunda,%20saya%20ingin%20tanya%20layanan%20fotokopi%20atau%20percetakan."
+        target="_blank" rel="noopener noreferrer" class="floating-wa" aria-label="Chat WhatsApp Restu Bunda" title="Chat WhatsApp Restu Bunda">
+        <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true">
+            <path d="M20.52 3.48A11.82 11.82 0 0 0 12.06 0C5.46 0 .1 5.37.1 11.96c0 2.1.55 4.16 1.6 5.97L0 24l6.24-1.64a11.9 11.9 0 0 0 5.82 1.48h.01c6.6 0 11.96-5.37 11.96-11.96 0-3.2-1.25-6.2-3.51-8.4ZM12.06 21.8h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.22-3.7.97.99-3.61-.24-.37a9.84 9.84 0 0 1-1.52-5.24c0-5.46 4.44-9.9 9.9-9.9 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.46-4.44 9.85-9.92 9.85Zm5.43-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.8-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.3 1.27.49 1.7.62.71.23 1.36.2 1.88.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z"/>
+        </svg>
         <span class="wa-tooltip">Chat WhatsApp</span>
     </a>
 
-    <!-- Scroll to Top Button (Fitur 4) -->
-    <button id="scrollTopBtn" class="scroll-top-btn" aria-label="Kembali ke atas" title="Kembali ke atas">
-        <i class="fa-solid fa-arrow-up"></i>
+    <!-- Scroll to Top Button -->
+    <button type="button" id="scrollTopBtn" class="scroll-top-btn" aria-label="Kembali ke atas" title="Kembali ke atas">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m18 15-6-6-6 6"/>
+        </svg>
     </button>
 
-    <!-- Scripts -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-    <script src="app.js"></script>
+    <script defer src="app.js"></script>
 </body>
 
 </html>

@@ -1,0 +1,21 @@
+# ==============================================================================
+# Restu Bunda Copy Center — Static Nginx Alpine Production Container
+# ==============================================================================
+FROM nginx:alpine
+
+# Remove default nginx static files
+RUN rm -rf /usr/share/nginx/html/*
+
+# Copy static website assets
+COPY index.html app.css app.js robots.txt sitemap.xml favicon.svg site.webmanifest /usr/share/nginx/html/
+COPY img/ /usr/share/nginx/html/img/
+
+# Copy custom Nginx SEO & caching config
+COPY nginx.conf /etc/nginx/conf.d/default.conf
+
+EXPOSE 80
+
+HEALTHCHECK --interval=15s --timeout=3s --start-period=5s --retries=3 \
+    CMD wget --quiet --tries=1 --spider http://127.0.0.1/healthz || exit 1
+
+CMD ["nginx", "-g", "daemon off;"]

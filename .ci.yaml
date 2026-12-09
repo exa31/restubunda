@@ -1,0 +1,37 @@
+# ==============================================================================
+# ExaForge CI/CD Engine Pipeline Configuration
+# Static Nginx Container Deployment for Restu Bunda Copy Center
+# ==============================================================================
+name: "Restu Bunda Copy Center CI/CD Pipeline"
+
+concurrency:
+  group: "deploy-restubunda"
+  cancel_in_progress: true
+
+inputs:
+  environment:
+    default: "production"
+    description: "Target deployment environment (production | staging)"
+
+jobs:
+  deploy_pipeline:
+    name: "Build & Rollout Restu Bunda Copy Center"
+    tags: ["linux", "docker", "k8s"]
+    timeout_seconds: 600
+    steps:
+      - name: "Build & Import Container Image to K3s"
+        run: |
+          docker build -t ghcr.io/exa31/restubunda:latest .
+          docker save ghcr.io/exa31/restubunda:latest | k3s ctr images import -
+
+      - name: "Rollout Deployment on Exa K3s Cluster"
+        run: |
+          KUBECMD="kubectl"
+          if [ -f "/etc/rancher/k3s/k3s.yaml" ]; then
+            KUBECMD="kubectl --kubeconfig=/etc/rancher/k3s/k3s.yaml"
+          elif [ -f "/home/deploy/.kube/config" ]; then
+            KUBECMD="kubectl --kubeconfig=/home/deploy/.kube/config"
+          fi
+          $KUBECMD set image deployment/restubunda restubunda=ghcr.io/exa31/restubunda:latest -n restubunda
+          $KUBECMD rollout restart deployment/restubunda -n restubunda
+          $KUBECMD rollout status deployment/restubunda -n restubunda --timeout=120s

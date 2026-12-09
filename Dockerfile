@@ -1,7 +1,7 @@
 # ==============================================================================
 # Restu Bunda Copy Center — Static Nginx Alpine Production Container
 # ==============================================================================
-FROM nginx:alpine
+FROM public.ecr.aws/nginx/nginx:alpine
 
 # Remove default nginx static files
 RUN rm -rf /usr/share/nginx/html/*

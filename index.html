@@ -21,7 +21,7 @@
     <title>Restu Bunda Copy Center — Fotokopi Warna A3+, Print, Undangan, Buku Yasin &amp; ATK Tegal</title>
     <meta name="description" content="Restu Bunda Copy Center melayani fotokopi warna A3+, print dokumen, bikin undangan walimatul &amp; warna tebal, cetak buku yasin, cetak foto, scan dokumen, ATK, dan penjilidan rapi di Tegal. Kirim file via WhatsApp tanpa antre lama.">
     <meta name="robots" content="index, follow, max-image-preview:large">
-    <meta name="theme-color" content="#1e3a8a">
+    <meta name="theme-color" content="#2563eb">
     <link rel="canonical" href="https://restubunda.eka-dev.cloud/">
 
     <!-- Open Graph / WhatsApp / Facebook -->
@@ -46,11 +46,11 @@
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="manifest" href="/site.webmanifest">
 
-    <!-- Performance: Preconnect & Preload LCP Hero Image -->
+    <!-- Performance: Preconnect & Preload LCP Hero Showcase -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" as="image" href="img/header.webp" type="image/webp" fetchpriority="high">
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Oleo+Script:wght@700&display=swap" rel="stylesheet">
+    <link rel="preload" as="image" href="img/hero-banner.webp" type="image/webp" fetchpriority="high">
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="app.css">
 
     <!-- Structured Data (JSON-LD): LocalBusiness + FAQPage -->
@@ -202,28 +202,53 @@
 <body>
     <a href="#main-content" class="skip-link">Langsung ke konten utama</a>
 
-    <!-- Navbar -->
+    <!-- Navbar with CMYK Print Accent Bar -->
     <nav class="navbar" id="mainNavbar" aria-label="Navigasi Utama">
+        <div class="cmyk-bar" aria-hidden="true">
+            <span class="cmyk-c"></span>
+            <span class="cmyk-m"></span>
+            <span class="cmyk-y"></span>
+            <span class="cmyk-k"></span>
+        </div>
         <div class="nav-container">
-            <div class="logo-section">
-                <a href="#header" class="logo" aria-label="Beranda Restu Bunda Copy Center">Restu Bunda</a>
-            </div>
+            <a href="#header" class="brand-lockup" aria-label="Beranda Restu Bunda Copy Center">
+                <span class="brand-mark" aria-hidden="true">
+                    <svg viewBox="0 0 40 40" width="38" height="38" fill="none">
+                        <rect x="4" y="9" width="22" height="27" rx="6" fill="#06b6d4" transform="rotate(-10 15 22)"/>
+                        <rect x="9" y="6" width="22" height="27" rx="6" fill="#ec4899" transform="rotate(-2 20 20)"/>
+                        <rect x="14" y="7" width="22" height="27" rx="6" fill="#f59e0b" transform="rotate(7 25 20)"/>
+                        <rect x="10" y="7" width="22" height="27" rx="6" fill="#2563eb"/>
+                        <path d="M15.5 16h11M15.5 21h8M15.5 26h5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/>
+                    </svg>
+                </span>
+                <span class="brand-text">
+                    <span class="brand-name">Restu Bunda</span>
+                    <span class="brand-sub">Copy Center &bull; A3+</span>
+                </span>
+            </a>
 
             <div class="nav-right-group">
                 <div class="right" id="navMenu">
-                    <a href="#tentang" class="nav-link">Tentang Kami</a>
                     <a href="#layanan" class="nav-link">Layanan</a>
+                    <a href="#tentang" class="nav-link">Tentang</a>
                     <a href="#cara-pesan" class="nav-link">Cara Pesan</a>
                     <a href="#faq" class="nav-link">FAQ</a>
-                    <a href="#kontak" class="nav-link">Lokasi &amp; Kontak</a>
+                    <a href="#kontak" class="nav-link">Lokasi</a>
+                    <a href="https://wa.me/6282326766113?text=Halo%20Restu%20Bunda,%20saya%20ingin%20tanya%20atau%20kirim%20file."
+                        target="_blank" rel="noopener noreferrer" class="nav-wa-pill">
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                            <path d="M20.52 3.48A11.82 11.82 0 0 0 12.06 0C5.46 0 .1 5.37.1 11.96c0 2.1.55 4.16 1.6 5.97L0 24l6.24-1.64a11.9 11.9 0 0 0 5.82 1.48h.01c6.6 0 11.96-5.37 11.96-11.96 0-3.2-1.25-6.2-3.51-8.4ZM12.06 21.8h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.22-3.7.97.99-3.61-.24-.37a9.84 9.84 0 0 1-1.52-5.24c0-5.46 4.44-9.9 9.9-9.9 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.46-4.44 9.85-9.92 9.85Zm5.43-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.8-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.3 1.27.49 1.7.62.71.23 1.36.2 1.88.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z"/>
+                        </svg>
+                        Chat WA
+                    </a>
                 </div>
 
-                <!-- Theme Toggle Button (2-state synced with system preference) -->
+                <!-- Theme Toggle -->
                 <button type="button" id="themeToggle" class="theme-toggle-btn" aria-label="Ganti tema terang atau gelap" title="Ganti Tema Terang / Gelap">
-                    <svg class="icon-svg icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <svg class="icon-svg icon-moon" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                         <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
                     </svg>
-                    <svg class="icon-svg icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <svg class="icon-svg icon-sun" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                         <circle cx="12" cy="12" r="4"/>
                         <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
                     </svg>
@@ -232,7 +257,7 @@
                 <!-- Mobile Nav Toggle -->
                 <button type="button" class="toggle-nav" id="navToggle" aria-label="Buka menu navigasi" aria-controls="navMenu" aria-expanded="false">
                     <svg class="icon-svg openNav" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
-                        <path d="M4 6h16M4 12h16M4 18h16"/>
+                        <path d="M4 7h16M4 12h16M4 17h12"/>
                     </svg>
                     <svg class="icon-svg closeNav" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
                         <path d="M18 6 6 18M6 6l12 12"/>
@@ -242,126 +267,153 @@
         </div>
     </nav>
 
-    <!-- Hero Section -->
+    <!-- Editorial Split Hero Section -->
     <header id="header" class="hero">
-        <picture class="hero-bg-picture" aria-hidden="true">
-            <source type="image/webp" srcset="img/header.webp">
-            <img src="img/header.jpg" alt="" class="hero-bg-img" width="1600" height="900" fetchpriority="high" decoding="async">
-        </picture>
-        <div class="header-overlay" aria-hidden="true"></div>
+        <div class="hero-ambient" aria-hidden="true">
+            <span class="blob blob-cyan"></span>
+            <span class="blob blob-magenta"></span>
+            <span class="blob blob-amber"></span>
+        </div>
 
-        <div class="content-header">
-            <span class="hero-pill">
-                <span class="pill-dot" aria-hidden="true"></span>
-                Tersedia Fotokopi &amp; Percetakan Warna A3+
-            </span>
-            <h1 class="name">Restu Bunda Copy Center</h1>
-            <p class="text-header">
-                Layanan <strong>Fotokopi Warna A3+</strong>, Print, Cetak Foto, Bikin Undangan (Biasa &amp; Warna Tebal), Cetak Buku Yasin, Scan Dokumen, Penjilidan, dan ATK lengkap. Kirim file via WhatsApp, cetak rapi tanpa antre lama.
-            </p>
+        <div class="container hero-grid">
+            <!-- Left Column: Brand Story & CTA -->
+            <div class="hero-copy">
+                <div class="hero-pill">
+                    <span class="cmyk-dots" aria-hidden="true">
+                        <i class="dot-c"></i><i class="dot-m"></i><i class="dot-y"></i><i class="dot-k"></i>
+                    </span>
+                    <span>Sedia Fotokopi &amp; Percetakan Warna <strong>A3+</strong></span>
+                </div>
 
-            <div class="btn-header">
-                <a href="https://wa.me/6282326766113?text=Halo%20Restu%20Bunda,%20saya%20ingin%20tanya%20atau%20kirim%20file%20untuk%20cetak/fotokopi."
-                    target="_blank" rel="noopener noreferrer" class="btn-primary">
-                    <svg class="btn-icon" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
-                        <path d="M20.52 3.48A11.82 11.82 0 0 0 12.06 0C5.46 0 .1 5.37.1 11.96c0 2.1.55 4.16 1.6 5.97L0 24l6.24-1.64a11.9 11.9 0 0 0 5.82 1.48h.01c6.6 0 11.96-5.37 11.96-11.96 0-3.2-1.25-6.2-3.51-8.4ZM12.06 21.8h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.22-3.7.97.99-3.61-.24-.37a9.84 9.84 0 0 1-1.52-5.24c0-5.46 4.44-9.9 9.9-9.9 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.46-4.44 9.85-9.92 9.85Zm5.43-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.8-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.3 1.27.49 1.7.62.71.23 1.36.2 1.88.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z"/>
-                    </svg>
-                    Kirim File via WhatsApp
-                </a>
-                <a href="#layanan" class="btn-second">Lihat Semua Layanan</a>
+                <h1 class="hero-title">
+                    Cetak Rapi &amp; Warna Tajam di <span class="brand-gradient">Restu Bunda</span>
+                </h1>
+
+                <p class="hero-subtitle">
+                    Terima <strong>fotokopi warna A3+</strong>, print dokumen, bikin <strong>undangan biasa (walimatul)</strong> hingga <strong>undangan warna kertas tebal</strong>, cetak buku Yasin, cetak foto, scan dokumen, penjilidan, &amp; ATK lengkap di Tegal.
+                </p>
+
+                <div class="btn-header">
+                    <a href="https://wa.me/6282326766113?text=Halo%20Restu%20Bunda,%20saya%20ingin%20tanya%20atau%20kirim%20file%20untuk%20cetak/fotokopi."
+                        target="_blank" rel="noopener noreferrer" class="btn-primary">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+                            <path d="M20.52 3.48A11.82 11.82 0 0 0 12.06 0C5.46 0 .1 5.37.1 11.96c0 2.1.55 4.16 1.6 5.97L0 24l6.24-1.64a11.9 11.9 0 0 0 5.82 1.48h.01c6.6 0 11.96-5.37 11.96-11.96 0-3.2-1.25-6.2-3.51-8.4ZM12.06 21.8h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.22-3.7.97.99-3.61-.24-.37a9.84 9.84 0 0 1-1.52-5.24c0-5.46 4.44-9.9 9.9-9.9 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.46-4.44 9.85-9.92 9.85Zm5.43-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.8-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.3 1.27.49 1.7.62.71.23 1.36.2 1.88.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z"/>
+                        </svg>
+                        Kirim File via WhatsApp
+                    </a>
+                    <a href="#layanan" class="btn-second">
+                        Lihat Semua Layanan
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M5 12h14M13 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                </div>
+
+                <ul class="hero-highlights" aria-label="Keunggulan Restu Bunda">
+                    <li>
+                        <span class="mini-badge badge-cyan" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8" rx="1"/></svg>
+                        </span>
+                        Warna hingga A3+
+                    </li>
+                    <li>
+                        <span class="mini-badge badge-rose" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m3 7 9 6 9-6"/></svg>
+                        </span>
+                        Undangan Biasa &amp; Tebal
+                    </li>
+                    <li>
+                        <span class="mini-badge badge-emerald" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13"/><path d="m22 2-7 20-4-9-9-4Z"/></svg>
+                        </span>
+                        Kirim File Tanpa Antre
+                    </li>
+                </ul>
             </div>
 
-            <ul class="hero-highlights" aria-label="Keunggulan layanan">
-                <li>
-                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
-                    Cetak Warna hingga A3+
-                </li>
-                <li>
-                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
-                    Undangan Biasa &amp; Kertas Tebal
-                </li>
-                <li>
-                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
-                    Bisa Kirim File Lewat WA
-                </li>
-            </ul>
+            <!-- Right Column: Layered Visual Print Showcase -->
+            <div class="hero-visual">
+                <div class="visual-backdrop" aria-hidden="true"></div>
+                <div class="visual-frame">
+                    <picture>
+                        <source type="image/webp" srcset="img/hero-banner.webp">
+                        <img src="img/hero-banner.jpg" alt="Toko Restu Bunda Copy Center dengan mesin fotokopi warna A3+ dan rak ATK rapi" width="1200" height="675" fetchpriority="high" decoding="async">
+                    </picture>
+
+                    <!-- Floating Print Chip 1 -->
+                    <div class="float-chip chip-top">
+                        <span class="chip-icon chip-icon-cmyk" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="20" height="20" fill="none">
+                                <rect x="3" y="5" width="11" height="14" rx="2.5" fill="#06b6d4" fill-opacity="0.3" stroke="#0284c7" stroke-width="1.8"/>
+                                <rect x="7" y="4" width="11" height="14" rx="2.5" fill="#ec4899" fill-opacity="0.25" stroke="#db2777" stroke-width="1.8"/>
+                                <rect x="10" y="6" width="11" height="14" rx="2.5" fill="#fef08a" stroke="#d97706" stroke-width="1.8"/>
+                            </svg>
+                        </span>
+                        <div class="chip-text">
+                            <strong>Colorful A3+</strong>
+                            <span>Print &amp; Fotokopi Warna</span>
+                        </div>
+                    </div>
+
+                    <!-- Floating Print Chip 2 -->
+                    <div class="float-chip chip-bottom">
+                        <span class="chip-pulse" aria-hidden="true"></span>
+                        <div class="chip-text">
+                            <strong>Bisa Kirim File WA</strong>
+                            <span>0823-2676-6113</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
     </header>
 
     <main id="main-content">
-        <!-- About & A3+ Spotlight Section -->
-        <section id="tentang" class="section-about reveal" aria-labelledby="about-heading">
-            <div class="container about-grid">
-                <div class="content-about">
-                    <span class="badge-subtitle">Tentang Kami</span>
-                    <h2 id="about-heading" class="section-heading">Solusi Fotokopi Warna A3+, Percetakan &amp; ATK Terpercaya</h2>
-                    <p class="description">
-                        <strong>Restu Bunda Copy Center</strong> melayani kebutuhan fotokopi, percetakan warna ukuran hingga <strong>A3+</strong>, cetak undangan, cetak buku Yasin, cetak foto, scan dokumen, penjilidan, serta perlengkapan alat tulis kantor (ATK) dan sekolah.
-                    </p>
-                    <p class="description">
-                        Baik untuk kebutuhan tugas sekolah, skripsi kampus, dokumen kantor, maupun persiapan acara keluarga seperti walimatul ursy dan tahlilan, kami siap melayani dengan hasil cetak bersih, tajam, rapi, dan pelayanan yang ramah.
-                    </p>
-
-                    <div class="about-features">
-                        <div class="about-feature-item">
-                            <span class="feature-icon" aria-hidden="true">A3+</span>
-                            <div>
-                                <h3>Mesin Warna A3+</h3>
-                                <p>Mendukung fotokopi &amp; print warna ukuran A4, F4, hingga A3+.</p>
-                            </div>
-                        </div>
-                        <div class="about-feature-item">
-                            <span class="feature-icon" aria-hidden="true">WA</span>
-                            <div>
-                                <h3>Cetak Tanpa Antre</h3>
-                                <p>Kirim file PDF/Word via WhatsApp atau Email, tinggal ambil saat selesai.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="img-header">
-                    <picture>
-                        <source type="image/webp" srcset="img/hero-banner.webp">
-                        <img src="img/hero-banner.jpg" alt="Interior Restu Bunda Copy Center dengan mesin fotokopi warna A3+ dan rak alat tulis kantor" width="1200" height="675" loading="lazy" decoding="async">
-                    </picture>
-                </div>
-            </div>
-        </section>
-
-        <!-- Services / Products Section -->
+        <!-- Services Section (Colorful Duotone Cards) -->
         <section id="layanan" class="section-services" aria-labelledby="services-heading">
             <div class="container">
                 <div class="section-title-wrap reveal">
                     <span class="badge-subtitle">Layanan &amp; Produk</span>
-                    <h2 id="services-heading" class="section-heading">Layanan Lengkap Restu Bunda</h2>
-                    <p class="section-lead">Semua kebutuhan fotokopi warna A3+, percetakan undangan, buku Yasin, cetak foto, scan, penjilidan, hingga ATK tersedia dalam satu tempat.</p>
+                    <h2 id="services-heading" class="section-heading">Semua Kebutuhan Cetak &amp; ATK dalam Satu Tempat</h2>
+                    <p class="section-lead">Dari fotokopi warna A3+, undangan walimatul hingga kertas tebal, buku Yasin, cetak foto, scan dokumen, penjilidan, sampai perlengkapan ATK.</p>
                 </div>
 
                 <div class="card-products">
                     <!-- Service 1: Fotokopi & Print Warna A3+ -->
-                    <article class="product-type featured-card reveal">
+                    <article class="product-type theme-cyan reveal">
                         <div class="img-wrapper">
-                            <span class="service-tag tag-accent">Unggulan A3+</span>
+                            <span class="service-tag tag-featured">Unggulan A3+</span>
                             <picture>
                                 <source type="image/webp" srcset="img/product-print.webp">
                                 <img class="img-product" src="img/product-print.jpg" alt="Mesin fotokopi dan print warna A3+ Restu Bunda Copy Center" width="800" height="600" loading="lazy" decoding="async">
                             </picture>
                         </div>
                         <div class="card-body">
+                            <div class="service-icon-badge icon-cyan" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="none">
+                                    <path d="M6 9V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v5" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+                                    <rect x="3" y="9" width="18" height="9" rx="3" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.9"/>
+                                    <rect x="6" y="14" width="12" height="7" rx="1.5" fill="#ffffff" stroke="currentColor" stroke-width="1.9"/>
+                                    <circle cx="17.5" cy="12" r="1" fill="#ec4899"/>
+                                    <circle cx="14.5" cy="12" r="1" fill="#f59e0b"/>
+                                </svg>
+                            </div>
                             <h3 class="name-product">Fotokopi &amp; Print Warna A3+</h3>
+                            <div class="spec-chips">
+                                <span>A3+</span><span>A4 &amp; F4</span><span>Full Color &amp; BW</span>
+                            </div>
                             <p class="description-product">
-                                Melayani fotokopi dan print hitam-putih maupun full color dari ukuran A4, F4 (Folio), hingga <strong>A3+</strong>. Tersedia pilihan kertas tipis, tebal, putih, maupun berwarna dengan hasil cetak tajam.
+                                Melayani fotokopi dan print hitam-putih maupun warna ukuran A4, F4 (Folio), hingga <strong>A3+</strong>. Pilihan kertas tipis, tebal, putih, maupun berwarna dengan hasil tajam.
                             </p>
                             <a href="https://wa.me/6282326766113?text=Halo%20Restu%20Bunda,%20saya%20ingin%20tanya%20layanan%20Fotokopi%20/%20Print%20Warna%20A3%2B." target="_blank" rel="noopener noreferrer" class="card-cta">
-                                Tanya / Kirim File
+                                <span>Tanya / Kirim File</span>
                                 <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
                             </a>
                         </div>
                     </article>
 
                     <!-- Service 2: Bikin Undangan -->
-                    <article class="product-type reveal">
+                    <article class="product-type theme-rose reveal">
                         <div class="img-wrapper">
                             <span class="service-tag">Biasa &amp; Kertas Tebal</span>
                             <picture>
@@ -370,19 +422,29 @@
                             </picture>
                         </div>
                         <div class="card-body">
+                            <div class="service-icon-badge icon-rose" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="none">
+                                    <rect x="3" y="5" width="18" height="14" rx="3" fill="currentColor" fill-opacity="0.14" stroke="currentColor" stroke-width="1.9"/>
+                                    <path d="m4 7 8 6 8-6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M12 10.8c.55-.85 1.8-.85 2.15 0 .32.78-.48 1.75-2.15 2.7-1.67-.95-2.47-1.92-2.15-2.7.35-.85 1.6-.85 2.15 0Z" fill="currentColor"/>
+                                </svg>
+                            </div>
                             <h3 class="name-product">Bikin Undangan</h3>
+                            <div class="spec-chips">
+                                <span>Walimatul</span><span>Tahlil &amp; Syukuran</span><span>Warna Tebal</span>
+                            </div>
                             <p class="description-product">
-                                Menerima pembuatan <strong>undangan biasa</strong> (walimatul ursy, tahlil, syukuran, khitanan) hingga <strong>undangan warna dengan kertas tebal/keras</strong>. Rapi, jelas, dan bisa konsultasi desain terlebih dahulu.
+                                Terima pembuatan <strong>undangan biasa</strong> (walimatul ursy, tahlil, syukuran, khitanan) hingga <strong>undangan warna kertas tebal/keras</strong>. Rapi, jelas, dan bisa konsultasi dulu.
                             </p>
                             <a href="https://wa.me/6282326766113?text=Halo%20Restu%20Bunda,%20saya%20ingin%20tanya%20pembuatan%20Undangan%20(biasa%20/%20warna%20kertas%20tebal)." target="_blank" rel="noopener noreferrer" class="card-cta">
-                                Konsultasi Undangan
+                                <span>Konsultasi Undangan</span>
                                 <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
                             </a>
                         </div>
                     </article>
 
                     <!-- Service 3: Cetak Buku Yasin -->
-                    <article class="product-type reveal">
+                    <article class="product-type theme-emerald reveal">
                         <div class="img-wrapper">
                             <span class="service-tag">Percetakan</span>
                             <picture>
@@ -391,40 +453,60 @@
                             </picture>
                         </div>
                         <div class="card-body">
+                            <div class="service-icon-badge icon-emerald" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="none">
+                                    <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5v14Z" fill="currentColor" fill-opacity="0.14" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+                                    <path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M13 3v7l2-1.5L17 10V3" fill="#f59e0b" stroke="#d97706" stroke-width="1.5" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
                             <h3 class="name-product">Cetak Buku Yasin</h3>
+                            <div class="spec-chips">
+                                <span>Yasin &amp; Tahlil</span><span>Cetak Jelas</span><span>Cover Rapi</span>
+                            </div>
                             <p class="description-product">
-                                Melayani cetak buku Yasin &amp; tahlil untuk mengenang almarhum/almarhumah dengan teks Arab &amp; terjemahan yang jelas, pilihan cover rapi, serta bisa menyertakan foto dan daftar keluarga.
+                                Melayani cetak buku Yasin &amp; tahlil untuk mengenang almarhum/almarhumah dengan teks yang jelas, pilihan cover rapi, serta bisa menyertakan foto dan daftar keluarga.
                             </p>
                             <a href="https://wa.me/6282326766113?text=Halo%20Restu%20Bunda,%20saya%20ingin%20tanya%20Cetak%20Buku%20Yasin." target="_blank" rel="noopener noreferrer" class="card-cta">
-                                Tanya Buku Yasin
+                                <span>Tanya Buku Yasin</span>
                                 <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
                             </a>
                         </div>
                     </article>
 
                     <!-- Service 4: Cetak Foto & Scan Dokumen -->
-                    <article class="product-type reveal">
+                    <article class="product-type theme-violet reveal">
                         <div class="img-wrapper">
-                            <span class="service-tag">Digital &amp; Foto</span>
+                            <span class="service-tag">Foto &amp; Digital</span>
                             <picture>
                                 <source type="image/webp" srcset="img/product-foto-scan.webp">
                                 <img class="img-product" src="img/product-foto-scan.jpg" alt="Layanan cetak pas foto, foto warna, dan scan dokumen digital" width="800" height="600" loading="lazy" decoding="async">
                             </picture>
                         </div>
                         <div class="card-body">
+                            <div class="service-icon-badge icon-violet" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="none">
+                                    <rect x="3" y="4" width="18" height="16" rx="3.5" fill="currentColor" fill-opacity="0.14" stroke="currentColor" stroke-width="1.9"/>
+                                    <circle cx="9" cy="9.5" r="1.8" fill="currentColor"/>
+                                    <path d="m21 15-4.5-4.5a1.5 1.5 0 0 0-2.1 0L7 18" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
                             <h3 class="name-product">Cetak Foto &amp; Scan Dokumen</h3>
+                            <div class="spec-chips">
+                                <span>Pas Foto</span><span>Foto Warna</span><span>Scan PDF / JPG</span>
+                            </div>
                             <p class="description-product">
-                                Melayani <strong>cetak foto</strong> warna (pas foto berbagai ukuran hingga foto cetak) serta <strong>scan dokumen</strong> ke file PDF atau JPG berkualitas jernih untuk keperluan administrasi, lamaran, dan arsip.
+                                Melayani <strong>cetak foto</strong> warna (pas foto berbagai ukuran hingga foto cetak) serta <strong>scan dokumen</strong> ke file PDF atau JPG jernih untuk keperluan administrasi dan arsip.
                             </p>
                             <a href="https://wa.me/6282326766113?text=Halo%20Restu%20Bunda,%20saya%20ingin%20tanya%20Cetak%20Foto%20/%20Scan%20Dokumen." target="_blank" rel="noopener noreferrer" class="card-cta">
-                                Pesan via WhatsApp
+                                <span>Pesan via WhatsApp</span>
                                 <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
                             </a>
                         </div>
                     </article>
 
                     <!-- Service 5: Penjilidan -->
-                    <article class="product-type reveal">
+                    <article class="product-type theme-amber reveal">
                         <div class="img-wrapper">
                             <span class="service-tag">Finishing</span>
                             <picture>
@@ -433,19 +515,29 @@
                             </picture>
                         </div>
                         <div class="card-body">
+                            <div class="service-icon-badge icon-amber" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="none">
+                                    <path d="M4 7.5 12 4l8 3.5-8 3.5L4 7.5Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+                                    <path d="m4 12.2 8 3.5 8-3.5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="m4 16.8 8 3.5 8-3.5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
                             <h3 class="name-product">Penjilidan Dokumen &amp; Skripsi</h3>
+                            <div class="spec-chips">
+                                <span>Softcover</span><span>Hardcover / Emboss</span><span>Lakban</span>
+                            </div>
                             <p class="description-product">
-                                Melayani penjilidan buku dan laporan seperti <strong>Softcover</strong>, <strong>Hardcover / skripsi</strong> dengan tulisan emas/silver (emboss), serta <strong>jilid lakban</strong> untuk berbagai ketebalan dokumen.
+                                Melayani penjilidan buku dan laporan seperti <strong>Softcover</strong>, <strong>Hardcover / skripsi</strong> dengan tulisan emas/silver (emboss), serta <strong>jilid lakban</strong> berbagai ketebalan.
                             </p>
                             <a href="https://wa.me/6282326766113?text=Halo%20Restu%20Bunda,%20saya%20ingin%20tanya%20layanan%20Penjilidan." target="_blank" rel="noopener noreferrer" class="card-cta">
-                                Tanya Penjilidan
+                                <span>Tanya Penjilidan</span>
                                 <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
                             </a>
                         </div>
                     </article>
 
                     <!-- Service 6: Alat Tulis Kantor (ATK) -->
-                    <article class="product-type reveal">
+                    <article class="product-type theme-teal reveal">
                         <div class="img-wrapper">
                             <span class="service-tag">Sekolah &amp; Kantor</span>
                             <picture>
@@ -454,12 +546,21 @@
                             </picture>
                         </div>
                         <div class="card-body">
+                            <div class="service-icon-badge icon-teal" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="none">
+                                    <path d="M16.8 3.6a2.4 2.4 0 0 1 3.4 3.4L8.8 18.4 4 20l1.6-4.8L16.8 3.6Z" fill="currentColor" fill-opacity="0.16" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+                                    <path d="m14.5 6 3.5 3.5" stroke="currentColor" stroke-width="1.9"/>
+                                </svg>
+                            </div>
                             <h3 class="name-product">Alat Tulis Kantor (ATK)</h3>
+                            <div class="spec-chips">
+                                <span>Buku &amp; Binder</span><span>Pulpen &amp; Map</span><span>Kebutuhan Sekolah</span>
+                            </div>
                             <p class="description-product">
-                                Menyediakan berbagai perlengkapan alat tulis kantor dan sekolah seperti buku tulis, binder, pulpen gel, pensil, map arsip, penggaris, penghapus, lem, dan kebutuhan harian lainnya.
+                                Menyediakan berbagai perlengkapan alat tulis kantor dan sekolah seperti buku tulis, binder, pulpen gel, pensil, map arsip, penggaris, penghapus, lem, dan kebutuhan lainnya.
                             </p>
                             <a href="https://wa.me/6282326766113?text=Halo%20Restu%20Bunda,%20saya%20ingin%20tanya%20ketersediaan%20ATK." target="_blank" rel="noopener noreferrer" class="card-cta">
-                                Cek Stok ATK
+                                <span>Cek Stok ATK</span>
                                 <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
                             </a>
                         </div>
@@ -468,36 +569,117 @@
             </div>
         </section>
 
-        <!-- How to Order Section -->
+        <!-- About & A3+ Studio Highlight Section -->
+        <section id="tentang" class="section-about reveal" aria-labelledby="about-heading">
+            <div class="container about-grid">
+                <div class="about-media">
+                    <picture>
+                        <source type="image/webp" srcset="img/header.webp">
+                        <img src="img/header.jpg" alt="Mesin cetak warna A3+ dan pilihan kertas warna di Restu Bunda Copy Center" width="1600" height="900" loading="lazy" decoding="async">
+                    </picture>
+                    <div class="about-sticker">
+                        <span class="sticker-dot" aria-hidden="true"></span>
+                        <span>Hasil Tajam • Pelayanan Ramah</span>
+                    </div>
+                </div>
+
+                <div class="content-about">
+                    <span class="badge-subtitle">Tentang Restu Bunda</span>
+                    <h2 id="about-heading" class="section-heading">Mitra Cetak Harian untuk Sekolah, Kampus, Kantor &amp; Acara Keluarga</h2>
+                    <p class="description">
+                        <strong>Restu Bunda Copy Center</strong> hadir membantu kebutuhan fotokopi warna <strong>A3+</strong>, print dokumen, bikin undangan, cetak buku Yasin, cetak foto, scan dokumen, penjilidan, serta ATK lengkap dengan kualitas terjaga.
+                    </p>
+                    <p class="description">
+                        Kami menjaga kebersihan hasil cetak, ketepatan warna, dan kerapian finishing — cukup kirim file lewat WhatsApp dari rumah, lalu ambil saat sudah siap.
+                    </p>
+
+                    <div class="about-features">
+                        <div class="about-feature-item">
+                            <span class="feature-duotone icon-cyan" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="22" height="22" fill="none">
+                                    <rect x="4" y="4" width="16" height="16" rx="4" fill="currentColor" fill-opacity="0.16" stroke="currentColor" stroke-width="1.9"/>
+                                    <path d="M8 15.5 10.6 8.5l2.6 7M8.8 13.4h3.6M15.8 9.2v4.6M13.5 11.5h4.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </span>
+                            <div>
+                                <h3>Cetak Warna A3+</h3>
+                                <p>Dukungan ukuran A4, F4, sampai A3+ untuk hasil lebih lega &amp; tajam.</p>
+                            </div>
+                        </div>
+                        <div class="about-feature-item">
+                            <span class="feature-duotone icon-emerald" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="22" height="22" fill="none">
+                                    <path d="M21 11.5a8.5 8.5 0 0 1-12.5 7.5L3 20.5l1.5-5.3A8.5 8.5 0 1 1 21 11.5Z" fill="currentColor" fill-opacity="0.16" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+                                    <path d="m9.2 12 2 2 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </span>
+                            <div>
+                                <h3>Pesan via WhatsApp</h3>
+                                <p>Kirim PDF/Word/foto terlebih dahulu agar langsung diproses tanpa antre.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How to Order Section (Connected 3-Step Flow) -->
         <section id="cara-pesan" class="section-steps reveal" aria-labelledby="steps-heading">
             <div class="container">
                 <div class="section-title-wrap">
                     <span class="badge-subtitle">Praktis &amp; Cepat</span>
-                    <h2 id="steps-heading" class="section-heading">Cara Pesan Tanpa Antre Lama</h2>
-                    <p class="section-lead">Kirim dokumen dari rumah atau kantor, kami proses langsung dan Anda tinggal ambil di toko.</p>
+                    <h2 id="steps-heading" class="section-heading">3 Langkah Mudah Cetak Tanpa Antre</h2>
+                    <p class="section-lead">Tidak perlu repot bawa flashdisk — kirim langsung dari HP Anda.</p>
                 </div>
 
                 <ol class="steps-grid">
                     <li class="step-card">
-                        <span class="step-number" aria-hidden="true">01</span>
+                        <div class="step-head">
+                            <span class="step-icon icon-cyan" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="none">
+                                    <path d="M12 16V4m0 0-4 4m4-4 4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M4 15v3a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3v-3" fill="currentColor" fill-opacity="0.14" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+                                </svg>
+                            </span>
+                            <span class="step-pill">Langkah 1</span>
+                        </div>
                         <h3>Kirim File atau Konsultasi</h3>
-                        <p>Kirim file PDF/Word/foto via WhatsApp ke <strong>0823-2676-6113</strong> atau email, atau konsultasikan jenis undangan &amp; buku Yasin Anda.</p>
+                        <p>Kirim file PDF/Word/foto lewat WhatsApp ke <strong>0823-2676-6113</strong> atau email, atau konsultasikan desain undangan &amp; buku Yasin.</p>
                     </li>
+
                     <li class="step-card">
-                        <span class="step-number" aria-hidden="true">02</span>
+                        <div class="step-head">
+                            <span class="step-icon icon-rose" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="none">
+                                    <rect x="4" y="4" width="16" height="16" rx="4" fill="currentColor" fill-opacity="0.14" stroke="currentColor" stroke-width="1.9"/>
+                                    <path d="M8 9h8M8 13h5M8 17h3" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+                                    <circle cx="16.5" cy="15.5" r="2" fill="currentColor"/>
+                                </svg>
+                            </span>
+                            <span class="step-pill">Langkah 2</span>
+                        </div>
                         <h3>Konfirmasi Detail Cetak</h3>
-                        <p>Sebutkan ukuran kertas (A4, F4, A3+), hitam-putih/warna, jumlah rangkap, serta pilihan kertas atau penjilidan yang diinginkan.</p>
+                        <p>Infokan ukuran kertas (A4, F4, A3+), hitam-putih atau warna, jumlah rangkap, serta jenis kertas atau penjilidan yang diinginkan.</p>
                     </li>
+
                     <li class="step-card">
-                        <span class="step-number" aria-hidden="true">03</span>
+                        <div class="step-head">
+                            <span class="step-icon icon-emerald" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="none">
+                                    <circle cx="12" cy="12" r="9" fill="currentColor" fill-opacity="0.14" stroke="currentColor" stroke-width="1.9"/>
+                                    <path d="m8.5 12.2 2.4 2.4 4.8-5" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </span>
+                            <span class="step-pill">Langkah 3</span>
+                        </div>
                         <h3>Proses Cepat &amp; Siap Diambil</h3>
-                        <p>Pesanan langsung kami kerjakan dengan rapi. Anda tinggal datang ke toko Restu Bunda untuk mengambil hasilnya.</p>
+                        <p>Pesanan langsung kami kerjakan dengan rapi. Begitu selesai, Anda tinggal datang ke toko Restu Bunda untuk mengambil hasilnya.</p>
                     </li>
                 </ol>
             </div>
         </section>
 
-        <!-- FAQ Section (Native accessible <details> accordion) -->
+        <!-- FAQ Section (Native <details> accordion) -->
         <section id="faq" class="section-faq reveal" aria-labelledby="faq-heading">
             <div class="faq-container">
                 <div class="section-title-wrap">
@@ -559,6 +741,26 @@
                             <p>Bisa. Untuk fotokopi dokumen, print tugas, scan dokumen, cetak foto, dan penjilidan lakban dapat langsung ditunggu di toko kami dengan pengerjaan cepat dan rapi.</p>
                         </div>
                     </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quick WhatsApp Promo Banner -->
+        <section class="section-banner reveal" aria-label="Ajakan kirim file via WhatsApp">
+            <div class="container">
+                <div class="cta-banner">
+                    <div class="cta-banner-copy">
+                        <span class="cta-kicker">Respon Cepat via WhatsApp</span>
+                        <h2>Butuh Cetak Warna A3+, Undangan, atau Buku Yasin?</h2>
+                        <p>Kirim file atau tanyakan estimasi langsung ke WhatsApp Restu Bunda — praktis, cepat, dan siap dibantu.</p>
+                    </div>
+                    <a href="https://wa.me/6282326766113?text=Halo%20Restu%20Bunda,%20saya%20ingin%20tanya%20harga%20/%20kirim%20file%20cetak."
+                        target="_blank" rel="noopener noreferrer" class="btn-banner-wa">
+                        <svg viewBox="0 0 24 24" width="21" height="21" fill="currentColor" aria-hidden="true">
+                            <path d="M20.52 3.48A11.82 11.82 0 0 0 12.06 0C5.46 0 .1 5.37.1 11.96c0 2.1.55 4.16 1.6 5.97L0 24l6.24-1.64a11.9 11.9 0 0 0 5.82 1.48h.01c6.6 0 11.96-5.37 11.96-11.96 0-3.2-1.25-6.2-3.51-8.4ZM12.06 21.8h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.22-3.7.97.99-3.61-.24-.37a9.84 9.84 0 0 1-1.52-5.24c0-5.46 4.44-9.9 9.9-9.9 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.46-4.44 9.85-9.92 9.85Zm5.43-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.8-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.3 1.27.49 1.7.62.71.23 1.36.2 1.88.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z"/>
+                        </svg>
+                        Chat 0823-2676-6113
+                    </a>
                 </div>
             </div>
         </section>
@@ -639,10 +841,12 @@
                         </div>
 
                         <div class="contact-note">
-                            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <circle cx="12" cy="12" r="10"/>
-                                <path d="M12 16v-4M12 8h.01"/>
-                            </svg>
+                            <span class="note-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <path d="M12 16v-4M12 8h.01"/>
+                                </svg>
+                            </span>
                             <span>File dapat dikirimkan langsung lewat WhatsApp atau Email untuk dicetak lebih dulu agar Anda tidak perlu antre lama.</span>
                         </div>
                     </div>
@@ -653,15 +857,35 @@
 
     <!-- Footer -->
     <footer class="footer">
+        <div class="cmyk-bar" aria-hidden="true">
+            <span class="cmyk-c"></span>
+            <span class="cmyk-m"></span>
+            <span class="cmyk-y"></span>
+            <span class="cmyk-k"></span>
+        </div>
         <div class="container footer-grid">
             <div class="footer-brand">
-                <a href="#header" class="logo footer-logo">Restu Bunda</a>
+                <a href="#header" class="brand-lockup footer-lockup">
+                    <span class="brand-mark" aria-hidden="true">
+                        <svg viewBox="0 0 40 40" width="34" height="34" fill="none">
+                            <rect x="4" y="9" width="22" height="27" rx="6" fill="#06b6d4" transform="rotate(-10 15 22)"/>
+                            <rect x="9" y="6" width="22" height="27" rx="6" fill="#ec4899" transform="rotate(-2 20 20)"/>
+                            <rect x="14" y="7" width="22" height="27" rx="6" fill="#f59e0b" transform="rotate(7 25 20)"/>
+                            <rect x="10" y="7" width="22" height="27" rx="6" fill="#3b82f6"/>
+                            <path d="M15.5 16h11M15.5 21h8M15.5 26h5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/>
+                        </svg>
+                    </span>
+                    <span class="brand-text">
+                        <span class="brand-name">Restu Bunda</span>
+                        <span class="brand-sub">Copy Center &bull; A3+</span>
+                    </span>
+                </a>
                 <p>Fotokopi Warna A3+, Print, Cetak Foto, Undangan (Biasa &amp; Warna Tebal), Cetak Buku Yasin, Scan Dokumen, Penjilidan &amp; ATK di Tegal.</p>
             </div>
             <nav class="footer-links" aria-label="Tautan cepat">
                 <h4>Menu</h4>
-                <a href="#tentang">Tentang Kami</a>
                 <a href="#layanan">Layanan</a>
+                <a href="#tentang">Tentang Kami</a>
                 <a href="#cara-pesan">Cara Pesan</a>
                 <a href="#faq">FAQ</a>
                 <a href="#kontak">Lokasi &amp; Kontak</a>
@@ -683,7 +907,7 @@
     <!-- Floating WhatsApp Button -->
     <a href="https://wa.me/6282326766113?text=Halo%20Restu%20Bunda,%20saya%20ingin%20tanya%20layanan%20fotokopi%20atau%20percetakan."
         target="_blank" rel="noopener noreferrer" class="floating-wa" aria-label="Chat WhatsApp Restu Bunda" title="Chat WhatsApp Restu Bunda">
-        <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="27" height="27" fill="currentColor" aria-hidden="true">
             <path d="M20.52 3.48A11.82 11.82 0 0 0 12.06 0C5.46 0 .1 5.37.1 11.96c0 2.1.55 4.16 1.6 5.97L0 24l6.24-1.64a11.9 11.9 0 0 0 5.82 1.48h.01c6.6 0 11.96-5.37 11.96-11.96 0-3.2-1.25-6.2-3.51-8.4ZM12.06 21.8h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.22-3.7.97.99-3.61-.24-.37a9.84 9.84 0 0 1-1.52-5.24c0-5.46 4.44-9.9 9.9-9.9 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.46-4.44 9.85-9.92 9.85Zm5.43-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.8-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.3 1.27.49 1.7.62.71.23 1.36.2 1.88.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z"/>
         </svg>
         <span class="wa-tooltip">Chat WhatsApp</span>

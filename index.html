@@ -51,7 +51,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preload" as="image" href="img/hero-banner.webp" type="image/webp" fetchpriority="high">
     <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="app.css?v=2">
+    <link rel="stylesheet" href="app.css?v=3">
 
     <!-- Structured Data (JSON-LD): LocalBusiness + FAQPage -->
     <script type="application/ld+json">
@@ -83,6 +83,32 @@
             "longitude": 109.1857714
           },
           "hasMap": "https://maps.app.goo.gl/FhEH8y519bGbLC8u9",
+          "openingHoursSpecification": [
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday"
+              ],
+              "opens": "07:00",
+              "closes": "21:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "Saturday",
+              "opens": "07:00",
+              "closes": "20:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "Sunday",
+              "opens": "08:00",
+              "closes": "21:00"
+            }
+          ],
           "areaServed": [
             {
               "@type": "AdministrativeArea",
@@ -848,7 +874,12 @@
                                         <span class="label">Jam Operasional</span>
                                         <span class="badge-action">Cek WA &rarr;</span>
                                     </div>
-                                    <p class="contact-val">Lebih baik chat WhatsApp dulu untuk memastikan toko sedang buka</p>
+                                    <ul class="hours-list">
+                                        <li><span>Senin – Jumat</span><strong>07.00 – 21.00 WIB</strong></li>
+                                        <li><span>Sabtu</span><strong>07.00 – 20.00 WIB</strong></li>
+                                        <li><span>Minggu</span><strong>08.00 – 21.00 WIB</strong></li>
+                                    </ul>
+                                    <p class="contact-sub">*Lebih baik chat WhatsApp dulu sebelum datang untuk memastikan toko sedang buka.</p>
                                 </div>
                             </a>
 
@@ -943,7 +974,7 @@
                 <p><a href="https://wa.me/6282326766113" target="_blank" rel="noopener noreferrer">WhatsApp: 0823-2676-6113</a></p>
                 <p><a href="mailto:ekasyafrinonazhifan@gmail.com">ekasyafrinonazhifan@gmail.com</a></p>
                 <p><a href="https://maps.app.goo.gl/FhEH8y519bGbLC8u9" target="_blank" rel="noopener noreferrer">Jl. Projosumarto II, Mindaka, Kec. Tarub, Kab. Tegal 52184</a></p>
-                <p>Jam Buka: Konfirmasi via WhatsApp sebelum datang</p>
+                <p>Sen–Jum 07.00–21.00 &bull; Sab 07.00–20.00 &bull; Min 08.00–21.00 WIB</p>
             </div>
         </div>
         <div class="footer-bottom">

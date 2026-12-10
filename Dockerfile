@@ -6,11 +6,12 @@ FROM public.ecr.aws/nginx/nginx:alpine
 # Remove default nginx static files
 RUN rm -rf /usr/share/nginx/html/*
 
-# Copy static website assets
+# Copy static website assets, self-hosted fonts, and responsive WebP images
 COPY index.html app.css app.js robots.txt sitemap.xml favicon.svg site.webmanifest /usr/share/nginx/html/
+COPY fonts/ /usr/share/nginx/html/fonts/
 COPY img/ /usr/share/nginx/html/img/
 
-# Copy custom Nginx SEO & caching config
+# Copy custom Nginx SEO, security & 1-year caching config
 COPY nginx.conf /etc/nginx/conf.d/default.conf
 
 EXPOSE 80

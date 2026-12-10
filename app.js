@@ -196,4 +196,26 @@
             window.scrollTo({ top: 0, behavior: 'smooth' });
         });
     }
+
+    // =========================================================================
+    // 6. Click-to-Load Interactive Google Maps Facade (Zero 3P Overhead on Load)
+    // =========================================================================
+    const loadMapBtn = document.getElementById('loadMapBtn');
+    const mapContainer = document.getElementById('mapContainer');
+
+    if (loadMapBtn && mapContainer) {
+        loadMapBtn.addEventListener('click', () => {
+            const src = mapContainer.getAttribute('data-map-src');
+            if (!src) return;
+            const iframe = document.createElement('iframe');
+            iframe.title = 'Peta Lokasi Google Maps Photo Copy Restu Bunda Tarub Tegal';
+            iframe.src = src;
+            iframe.width = '600';
+            iframe.height = '400';
+            iframe.allowFullscreen = true;
+            iframe.loading = 'eager';
+            iframe.referrerPolicy = 'no-referrer-when-downgrade';
+            mapContainer.replaceWith(iframe);
+        });
+    }
 })();

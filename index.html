@@ -5,17 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="color-scheme" content="light dark">
-    <script>
-        (function () {
-            try {
-                var saved = localStorage.getItem('restubunda_color_scheme');
-                if (saved === 'light' || saved === 'dark') {
-                    document.querySelector('meta[name="color-scheme"]').content = saved;
-                    document.documentElement.setAttribute('data-theme', saved);
-                }
-            } catch (e) {}
-        })();
-    </script>
+    <script>(function(){try{var s=localStorage.getItem("restubunda_color_scheme");if(s==="light"||s==="dark"){document.querySelector('meta[name="color-scheme"]').content=s;document.documentElement.setAttribute("data-theme",s);}}catch(e){}})();</script>
 
     <!-- Primary SEO Meta Tags -->
     <title>Restu Bunda Copy Center Tarub Tegal — Fotokopi Warna A3+, Undangan, Buku Yasin &amp; ATK</title>
@@ -43,15 +33,14 @@
     <meta name="twitter:image" content="https://restubunda.eka-dev.cloud/img/og-cover.jpg">
 
     <!-- Icons & Web Manifest -->
-    <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
+    <link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml">
     <link rel="manifest" href="/site.webmanifest">
 
-    <!-- Performance: Preconnect & Preload LCP Hero Showcase -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" as="image" href="img/hero-banner.webp" type="image/webp" fetchpriority="high">
-    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="app.css?v=3">
+    <!-- Performance: Zero Third-Party Font Requests + Responsive LCP Preload -->
+    <link rel="preload" as="font" href="fonts/plus-jakarta-sans.woff2" type="font/woff2" crossorigin>
+    <link rel="preload" as="font" href="fonts/bricolage-grotesque.woff2" type="font/woff2" crossorigin>
+    <link rel="preload" as="image" href="img/hero-banner-640w.webp" imagesrcset="img/hero-banner-640w.webp 640w, img/hero-banner.webp 1200w" imagesizes="(max-width: 768px) 92vw, 540px" type="image/webp" fetchpriority="high">
+    <link rel="stylesheet" href="app.css?v=4">
 
     <!-- Structured Data (JSON-LD): LocalBusiness + FAQPage -->
     <script type="application/ld+json">
@@ -307,12 +296,6 @@
 
     <!-- Editorial Split Hero Section -->
     <header id="header" class="hero">
-        <div class="hero-ambient" aria-hidden="true">
-            <span class="blob blob-cyan"></span>
-            <span class="blob blob-magenta"></span>
-            <span class="blob blob-amber"></span>
-        </div>
-
         <div class="container hero-grid">
             <!-- Left Column: Brand Story & CTA -->
             <div class="hero-copy">
@@ -374,7 +357,7 @@
                 <div class="visual-backdrop" aria-hidden="true"></div>
                 <div class="visual-frame">
                     <picture>
-                        <source type="image/webp" srcset="img/hero-banner.webp">
+                        <source type="image/webp" srcset="img/hero-banner-640w.webp 640w, img/hero-banner.webp 1200w" sizes="(max-width: 768px) 92vw, 540px">
                         <img src="img/hero-banner.jpg" alt="Toko Restu Bunda Copy Center dengan mesin fotokopi warna A3+ dan rak ATK rapi" width="1200" height="675" fetchpriority="high" decoding="async">
                     </picture>
 
@@ -422,7 +405,7 @@
                         <div class="img-wrapper">
                             <span class="service-tag tag-featured">Unggulan A3+</span>
                             <picture>
-                                <source type="image/webp" srcset="img/product-print.webp">
+                                <source type="image/webp" srcset="img/product-print-480w.webp 480w, img/product-print.webp 800w" sizes="(max-width: 768px) 92vw, (max-width: 1024px) 46vw, 370px">
                                 <img class="img-product" src="img/product-print.jpg" alt="Mesin fotokopi dan print warna A3+ Restu Bunda Copy Center" width="800" height="600" loading="lazy" decoding="async">
                             </picture>
                         </div>
@@ -455,7 +438,7 @@
                         <div class="img-wrapper">
                             <span class="service-tag">Biasa &amp; Kertas Tebal</span>
                             <picture>
-                                <source type="image/webp" srcset="img/product-undangan.webp">
+                                <source type="image/webp" srcset="img/product-undangan-480w.webp 480w, img/product-undangan.webp 800w" sizes="(max-width: 768px) 92vw, (max-width: 1024px) 46vw, 370px">
                                 <img class="img-product" src="img/product-undangan.jpg" alt="Contoh undangan biasa walimatul dan undangan warna kertas tebal keras" width="800" height="600" loading="lazy" decoding="async">
                             </picture>
                         </div>
@@ -486,7 +469,7 @@
                         <div class="img-wrapper">
                             <span class="service-tag">Percetakan</span>
                             <picture>
-                                <source type="image/webp" srcset="img/product-yasin.webp">
+                                <source type="image/webp" srcset="img/product-yasin-480w.webp 480w, img/product-yasin.webp 800w" sizes="(max-width: 768px) 92vw, (max-width: 1024px) 46vw, 370px">
                                 <img class="img-product" src="img/product-yasin.jpg" alt="Cetak buku Yasin dan tahlil dengan sampul rapi" width="800" height="600" loading="lazy" decoding="async">
                             </picture>
                         </div>
@@ -517,7 +500,7 @@
                         <div class="img-wrapper">
                             <span class="service-tag">Foto &amp; Digital</span>
                             <picture>
-                                <source type="image/webp" srcset="img/product-foto-scan.webp">
+                                <source type="image/webp" srcset="img/product-foto-scan-480w.webp 480w, img/product-foto-scan.webp 800w" sizes="(max-width: 768px) 92vw, (max-width: 1024px) 46vw, 370px">
                                 <img class="img-product" src="img/product-foto-scan.jpg" alt="Layanan cetak pas foto, foto warna, dan scan dokumen digital" width="800" height="600" loading="lazy" decoding="async">
                             </picture>
                         </div>
@@ -548,7 +531,7 @@
                         <div class="img-wrapper">
                             <span class="service-tag">Finishing</span>
                             <picture>
-                                <source type="image/webp" srcset="img/product-jilid.webp">
+                                <source type="image/webp" srcset="img/product-jilid-480w.webp 480w, img/product-jilid.webp 800w" sizes="(max-width: 768px) 92vw, (max-width: 1024px) 46vw, 370px">
                                 <img class="img-product" src="img/product-jilid.jpg" alt="Penjilidan Softcover, Hardcover skripsi, dan lakban rapi" width="800" height="600" loading="lazy" decoding="async">
                             </picture>
                         </div>
@@ -579,7 +562,7 @@
                         <div class="img-wrapper">
                             <span class="service-tag">Sekolah &amp; Kantor</span>
                             <picture>
-                                <source type="image/webp" srcset="img/product-atk.webp">
+                                <source type="image/webp" srcset="img/product-atk-480w.webp 480w, img/product-atk.webp 800w" sizes="(max-width: 768px) 92vw, (max-width: 1024px) 46vw, 370px">
                                 <img class="img-product" src="img/product-atk.jpg" alt="Perlengkapan alat tulis kantor dan sekolah ATK lengkap" width="800" height="600" loading="lazy" decoding="async">
                             </picture>
                         </div>
@@ -612,7 +595,7 @@
             <div class="container about-grid">
                 <div class="about-media">
                     <picture>
-                        <source type="image/webp" srcset="img/header.webp">
+                        <source type="image/webp" srcset="img/header-640w.webp 640w, img/header.webp 1600w" sizes="(max-width: 768px) 92vw, 540px">
                         <img src="img/header.jpg" alt="Mesin cetak warna A3+ dan pilihan kertas warna di Restu Bunda Copy Center" width="1600" height="900" loading="lazy" decoding="async">
                     </picture>
                     <div class="about-sticker">
@@ -826,12 +809,27 @@
                                 Buka Rute Peta
                             </a>
                         </div>
-                        <iframe
-                            title="Peta Lokasi Google Maps Photo Copy Restu Bunda Tegal"
-                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1980.3657674055994!2d109.18416660294503!3d-6.922662052246024!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6fb9e2c1af2a3b%3A0x15a7f97b47c368c!2sPhoto%20Copy%20Restu%20Bunda!5e0!3m2!1sid!2sid!4v1715592126985!5m2!1sid!2sid"
-                            width="600" height="400" allowfullscreen="" loading="lazy"
-                            referrerpolicy="no-referrer-when-downgrade">
-                        </iframe>
+                        <div class="map-facade" id="mapContainer" data-map-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1980.3657674055994!2d109.18416660294503!3d-6.922662052246024!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6fb9e2c1af2a3b%3A0x15a7f97b47c368c!2sPhoto%20Copy%20Restu%20Bunda!5e0!3m2!1sid!2sid!4v1715592126985!5m2!1sid!2sid">
+                            <div class="map-facade-card">
+                                <span class="map-facade-pin" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" width="30" height="30" fill="none">
+                                        <path d="M12 21s-6.5-5.6-6.5-11A6.5 6.5 0 0 1 18.5 10c0 5.4-6.5 11-6.5 11Z" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                                        <circle cx="12" cy="10" r="2.4" fill="currentColor"/>
+                                    </svg>
+                                </span>
+                                <h3>Photo Copy Restu Bunda</h3>
+                                <p>Jl. Projosumarto II, Mindaka, Kec. Tarub, Kab. Tegal 52184 (dekat Polsek Tarub)</p>
+                                <div class="map-facade-actions">
+                                    <button type="button" id="loadMapBtn" class="btn-map-load">
+                                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>
+                                        Muat Peta Interaktif
+                                    </button>
+                                    <a href="https://maps.app.goo.gl/FhEH8y519bGbLC8u9" target="_blank" rel="noopener noreferrer" class="btn-map-ext">
+                                        Buka Google Maps
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
                     </div>
 
                     <!-- Contact Card -->
@@ -1000,7 +998,7 @@
         </svg>
     </button>
 
-    <script defer src="app.js?v=2"></script>
+    <script defer src="app.js?v=4"></script>
 </body>
 
 </html>

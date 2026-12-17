@@ -1,6 +1,7 @@
 # ==============================================================================
 # ExaForge CI/CD Engine Pipeline Configuration
 # Static Nginx Container Deployment for Restu Bunda Copy Center
+# (Semantic Release Versioning + K3s Image Pinning)
 # ==============================================================================
 name: "Restu Bunda Copy Center CI/CD Pipeline"
 
@@ -15,23 +16,121 @@ inputs:
 
 jobs:
   deploy_pipeline:
-    name: "Build & Rollout Restu Bunda Copy Center"
+    name: "Release, Build & Rollout Restu Bunda Copy Center"
     tags: ["linux", "docker", "k8s"]
-    timeout_seconds: 600
+    timeout_seconds: 900
     steps:
-      - name: "Build & Import Container Image to K3s"
+      - name: "Semantic Release & Resolve Image Version"
         run: |
-          docker build -t ghcr.io/exa31/restubunda:latest .
-          docker save ghcr.io/exa31/restubunda:latest | k3s ctr images import -
+          set -e
+          set +x
 
-      - name: "Rollout Deployment on Exa K3s Cluster"
+          if [ -z "${GITHUB_TOKEN:-}" ]; then
+            echo "❌ GITHUB_TOKEN secret is missing in ExaForge — required for semantic-release."
+            exit 1
+          fi
+
+          export CI=true
+          export GIT_AUTHOR_NAME="ExaForge Release Bot"
+          export GIT_AUTHOR_EMAIL="release-bot@exa-dev.cloud"
+          export GIT_COMMITTER_NAME="ExaForge Release Bot"
+          export GIT_COMMITTER_EMAIL="release-bot@exa-dev.cloud"
+
+          git config user.name "$GIT_AUTHOR_NAME"
+          git config user.email "$GIT_AUTHOR_EMAIL"
+
+          AUTH_HDR="$(printf 'x-access-token:%s' "$GITHUB_TOKEN" | base64 | tr -d '\n')"
+          git fetch --unshallow 2>/dev/null || git -c http.extraheader="AUTHORIZATION: basic ${AUTH_HDR}" fetch --unshallow 2>/dev/null || true
+          git -c http.extraheader="AUTHORIZATION: basic ${AUTH_HDR}" fetch origin main --tags --force 2>/dev/null || true
+          git checkout -B main HEAD
+          git remote set-url origin "https://github.com/exa31/restubunda.git"
+
+          USE_HOST_NODE=0
+          if command -v node >/dev/null 2>&1; then
+            NODE_MAJOR="$(node -p "process.versions.node.split('.')[0]" 2>/dev/null || echo 0)"
+            if [ "${NODE_MAJOR:-0}" -ge 22 ]; then
+              USE_HOST_NODE=1
+            fi
+          fi
+
+          if [ "$USE_HOST_NODE" -eq 1 ]; then
+            SR_DIR="${HOME:-/tmp}/.cache/exaforge-semantic-release"
+            mkdir -p "$SR_DIR"
+            if [ ! -x "$SR_DIR/node_modules/.bin/semantic-release" ]; then
+              npm install --prefix "$SR_DIR" --no-save --no-audit --no-fund \
+                semantic-release@24 \
+                @semantic-release/changelog@6 \
+                @semantic-release/git@10 \
+                @semantic-release/github@11 \
+                @semantic-release/commit-analyzer@13 \
+                @semantic-release/release-notes-generator@14
+            fi
+            NODE_PATH="$SR_DIR/node_modules" "$SR_DIR/node_modules/.bin/semantic-release"
+          else
+            docker run --rm \
+              -v "$PWD:/repo" \
+              -v /tmp/exaforge-sr-node22:/sr \
+              -w /repo \
+              -e GITHUB_TOKEN \
+              -e CI=true \
+              -e GIT_AUTHOR_NAME \
+              -e GIT_AUTHOR_EMAIL \
+              -e GIT_COMMITTER_NAME \
+              -e GIT_COMMITTER_EMAIL \
+              node:22-slim sh -c '
+                set -e
+                if ! command -v git >/dev/null 2>&1; then
+                  apt-get update -qq && apt-get install -y -qq --no-install-recommends git ca-certificates >/dev/null
+                fi
+                git config --global --add safe.directory /repo
+                if [ ! -x /sr/node_modules/.bin/semantic-release ]; then
+                  npm install --prefix /sr --no-save --no-audit --no-fund \
+                    semantic-release@24 \
+                    @semantic-release/changelog@6 \
+                    @semantic-release/git@10 \
+                    @semantic-release/github@11 \
+                    @semantic-release/commit-analyzer@13 \
+                    @semantic-release/release-notes-generator@14
+                fi
+                NODE_PATH=/sr/node_modules /sr/node_modules/.bin/semantic-release
+              '
+          fi
+
+          git -c http.extraheader="AUTHORIZATION: basic ${AUTH_HDR}" fetch origin --tags --force 2>/dev/null || true
+          VERSION="$(git describe --tags --match 'v*' --abbrev=0 2>/dev/null || echo 'v0.0.0')"
+          SHORT_SHA="$(git rev-parse --short HEAD)"
+          DEPLOY_TAG="${VERSION}-${SHORT_SHA}"
+
+          printf 'VERSION=%s\nSHORT_SHA=%s\nDEPLOY_TAG=%s\n' "$VERSION" "$SHORT_SHA" "$DEPLOY_TAG" > .ci-version.env
+          echo "✅ Resolved Release Version: VERSION=${VERSION}, SHORT_SHA=${SHORT_SHA}, DEPLOY_TAG=${DEPLOY_TAG}"
+
+      - name: "Build, Tag & Import Container Image to K3s"
         run: |
+          set -e
+          . ./.ci-version.env
+          IMG="restubunda"
+          docker build \
+            -t "ghcr.io/exa31/${IMG}:${DEPLOY_TAG}" \
+            -t "ghcr.io/exa31/${IMG}:${VERSION}" \
+            -t "ghcr.io/exa31/${IMG}:latest" \
+            .
+          docker save "ghcr.io/exa31/${IMG}:${DEPLOY_TAG}" "ghcr.io/exa31/${IMG}:latest" | k3s ctr images import -
+          k3s ctr images label "ghcr.io/exa31/${IMG}:${DEPLOY_TAG}" io.cri-containerd.pinned=pinned || true
+          k3s ctr images label "ghcr.io/exa31/${IMG}:latest" io.cri-containerd.pinned=pinned || true
+          for old_img in $(k3s ctr images list -q | grep "^ghcr.io/exa31/${IMG}:v" | grep -v "^ghcr.io/exa31/${IMG}:${DEPLOY_TAG}$" || true); do
+            k3s ctr images label "$old_img" io.cri-containerd.pinned= >/dev/null 2>&1 || true
+          done
+
+      - name: "Rollout Versioned Image on Exa K3s Cluster"
+        run: |
+          set -e
+          . ./.ci-version.env
           KUBECMD="kubectl"
           if [ -f "/etc/rancher/k3s/k3s.yaml" ]; then
             KUBECMD="kubectl --kubeconfig=/etc/rancher/k3s/k3s.yaml"
           elif [ -f "/home/deploy/.kube/config" ]; then
             KUBECMD="kubectl --kubeconfig=/home/deploy/.kube/config"
           fi
-          $KUBECMD set image deployment/restubunda restubunda=ghcr.io/exa31/restubunda:latest -n restubunda
-          $KUBECMD rollout restart deployment/restubunda -n restubunda
+          $KUBECMD set image deployment/restubunda -n restubunda "restubunda=ghcr.io/exa31/restubunda:${DEPLOY_TAG}"
           $KUBECMD rollout status deployment/restubunda -n restubunda --timeout=120s
+          echo "🚀 Deployed Restu Bunda release tag: ${DEPLOY_TAG}"

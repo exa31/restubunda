@@ -1,5 +1,8 @@
 .git
 .gitignore
+.ci-version.env
+.releaserc.json
+CHANGELOG.md
 .github
 .DS_Store
 .ci.yaml

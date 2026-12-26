@@ -7,7 +7,7 @@ FROM public.ecr.aws/nginx/nginx:alpine
 RUN rm -rf /usr/share/nginx/html/*
 
 # Copy static website assets, self-hosted fonts, and responsive WebP images
-COPY index.html app.css app.js robots.txt sitemap.xml favicon.svg site.webmanifest /usr/share/nginx/html/
+COPY index.html fotocopy-warna-a3-tarub.html bikin-undangan-tarub-tegal.html cetak-buku-yasin-tarub-tegal.html app.css app.js robots.txt sitemap.xml favicon.svg site.webmanifest /usr/share/nginx/html/
 COPY fonts/ /usr/share/nginx/html/fonts/
 COPY img/ /usr/share/nginx/html/img/
 

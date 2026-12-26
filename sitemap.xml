@@ -2,8 +2,26 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://restubunda.eka-dev.cloud/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://restubunda.eka-dev.cloud/fotocopy-warna-a3-tarub</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://restubunda.eka-dev.cloud/bikin-undangan-tarub-tegal</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://restubunda.eka-dev.cloud/cetak-buku-yasin-tarub-tegal</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
   </url>
 </urlset>

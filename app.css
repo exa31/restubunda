@@ -909,6 +909,7 @@ img {
     display: inline-flex;
     align-items: center;
     justify-content: space-between;
+    width: 100%;
     padding: 0.68rem 1rem;
     border-radius: 12px;
     font-size: 0.88rem;
@@ -918,10 +919,203 @@ img {
     border: 1px solid var(--border-color);
 }
 
+.card-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+}
+
+.card-detail-link {
+    text-align: center;
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    padding: 0.2rem 0.4rem;
+}
+
+.card-detail-link:hover {
+    color: var(--card-accent);
+}
+
 .product-type:hover .card-cta {
     background: var(--card-accent);
     color: #ffffff;
     border-color: var(--card-accent);
+}
+
+/* ==========================================================================
+   Local Service Area & Dedicated SEO Subpages
+   ========================================================================== */
+.section-area {
+    padding: 5.25rem 0;
+    background: var(--bg-page);
+    border-top: 1px solid var(--border-color);
+}
+
+.area-pills {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.6rem;
+    max-width: 920px;
+    margin: 0 auto 2.5rem;
+}
+
+.area-pill {
+    padding: 0.42rem 0.95rem;
+    border-radius: 9999px;
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    font-size: 0.86rem;
+    font-weight: 600;
+    color: var(--text-heading);
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+}
+
+.area-links-grid,
+.related-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.area-link-card,
+.related-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+    padding: 1.5rem;
+    border-radius: 20px;
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    box-shadow: var(--shadow-soft);
+}
+
+.area-link-card:hover,
+.related-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-hover);
+    border-color: var(--brand-cobalt);
+}
+
+.area-link-kicker {
+    font-size: 0.72rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    color: var(--brand-cobalt);
+}
+
+.area-link-card h3,
+.related-card h3 {
+    font-size: 1.12rem;
+    font-weight: 800;
+    color: var(--text-heading);
+    line-height: 1.3;
+}
+
+.area-link-card p,
+.related-card p {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    line-height: 1.58;
+    flex-grow: 1;
+}
+
+.area-link-arrow {
+    margin-top: 0.5rem;
+    font-size: 0.86rem;
+    font-weight: 700;
+    color: var(--brand-cobalt);
+}
+
+.subpage-hero {
+    padding: 7.5rem 0 4.5rem;
+    background-image:
+        radial-gradient(circle at 8% 12%, rgba(6, 182, 212, 0.14) 0%, transparent 42%),
+        radial-gradient(circle at 92% 18%, rgba(236, 72, 153, 0.1) 0%, transparent 40%),
+        radial-gradient(var(--border-color) 1px, transparent 1px);
+    background-size: 100% 100%, 100% 100%, 26px 26px;
+}
+
+.breadcrumb {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.86rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-bottom: 1.75rem;
+}
+
+.breadcrumb a {
+    color: var(--brand-cobalt);
+}
+
+.breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+.subpage-grid {
+    display: grid;
+    grid-template-columns: 1.08fr 0.92fr;
+    align-items: center;
+    gap: 3rem;
+}
+
+.subpage-media {
+    border-radius: 26px;
+    background: var(--bg-surface);
+    padding: 0.6rem;
+    box-shadow: var(--shadow-hover);
+    border: 1px solid var(--border-color);
+}
+
+.subpage-media img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.info-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+}
+
+.info-card {
+    position: relative;
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 22px;
+    padding: 1.85rem;
+    box-shadow: var(--shadow-soft);
+}
+
+.info-card .service-tag {
+    position: static;
+    display: inline-block;
+    margin-bottom: 0.9rem;
+}
+
+.info-card h3 {
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: var(--text-heading);
+    margin-bottom: 0.5rem;
+}
+
+.info-card p {
+    font-size: 0.95rem;
+    color: var(--text-muted);
+    line-height: 1.65;
+}
+
+.info-card strong {
+    color: var(--text-heading);
 }
 
 /* ==========================================================================
@@ -1835,6 +2029,20 @@ img {
         grid-template-columns: repeat(2, 1fr);
     }
 
+    .area-links-grid,
+    .related-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .subpage-grid {
+        grid-template-columns: 1fr;
+        gap: 2.25rem;
+    }
+
+    .info-cards-grid {
+        grid-template-columns: 1fr;
+    }
+
     .about-grid {
         grid-template-columns: 1fr;
         gap: 2.75rem;
@@ -1926,9 +2134,14 @@ img {
     .section-services,
     .section-steps,
     .section-faq,
+    .section-area,
     .section-contact {
         padding-top: 4.25rem;
         padding-bottom: 4.25rem;
+    }
+
+    .subpage-hero {
+        padding: 6.5rem 0 3.5rem;
     }
 
     .section-faq {

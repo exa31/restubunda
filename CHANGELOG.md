@@ -1,3 +1,10 @@
+# [1.1.0](https://github.com/exa31/restubunda/compare/v1.0.0...v1.1.0) (2026-12-26)
+
+
+### Features
+
+* **seo:** add fotocopy/terdekat keywords, WebSite schema, Tarub service area, and 3 dedicated clean-URL landing pages ([a7d78e5](https://github.com/exa31/restubunda/commit/a7d78e59aed9d5f0e15c50161f77ec04069a22f6))
+
 # 1.0.0 (2026-12-17)
 
 

@@ -1,3 +1,10 @@
+## [1.1.1](https://github.com/exa31/restubunda/compare/v1.1.0...v1.1.1) (2026-12-26)
+
+
+### Bug Fixes
+
+* **seo:** use relative 301 redirects behind proxy and bump app.css cache key to v=6 ([5612703](https://github.com/exa31/restubunda/commit/561270379c5c2c379ffa39a0bb58f6497d72e278))
+
 # [1.1.0](https://github.com/exa31/restubunda/compare/v1.0.0...v1.1.0) (2026-12-26)
 
 

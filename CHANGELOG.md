@@ -1,3 +1,10 @@
+# [1.3.0](https://github.com/exa31/restubunda/compare/v1.2.0...v1.3.0) (2026-12-26)
+
+
+### Features
+
+* **seo:** expand white-hat alternateName variants and knowsAbout schema ([8fba99e](https://github.com/exa31/restubunda/commit/8fba99efac5cbf6962e43eb50d046080322894aa))
+
 # [1.2.0](https://github.com/exa31/restubunda/compare/v1.1.1...v1.2.0) (2026-12-26)
 
 

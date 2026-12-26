@@ -1,3 +1,10 @@
+# [1.2.0](https://github.com/exa31/restubunda/compare/v1.1.1...v1.2.0) (2026-12-26)
+
+
+### Features
+
+* **seo:** include joined 'Restubunda Fotokopi' brand spelling across all pages and schema ([f760696](https://github.com/exa31/restubunda/commit/f760696e7e1babeb5d927a90cd5870139ff13b18))
+
 ## [1.1.1](https://github.com/exa31/restubunda/compare/v1.1.0...v1.1.1) (2026-12-26)
 
 

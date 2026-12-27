@@ -1,3 +1,10 @@
+# [1.4.0](https://github.com/exa31/restubunda/compare/v1.3.0...v1.4.0) (2026-12-27)
+
+
+### Features
+
+* add custom 404 page and allow Cloudflare Web Analytics in CSP ([2e98aaa](https://github.com/exa31/restubunda/commit/2e98aaab6a3afa317432ccd66707fb97b3ff2723))
+
 # [1.3.0](https://github.com/exa31/restubunda/compare/v1.2.0...v1.3.0) (2026-12-26)
 
 
